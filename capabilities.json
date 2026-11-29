@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-28.2151",
-  "generated": "2026-11-28T21:51:36",
+  "version": "2026-11-29.0428",
+  "generated": "2026-11-29T04:28:26",
   "capabilities": [
     {
       "id": "a_mir",
@@ -2990,7 +2990,41 @@
         "omi-gpt"
       ],
       "limits": "APK compilato, provato solo in anteprima con risposte finte; mai con una sessione ChatGPT vera ne' sul telefono; soglie non validate; reazioni e attenzione sono ipotesi; automatizzare chatgpt.com viola i termini del servizio."
+    },
+    {
+      "id": "x_reel_verticale_a_tempo",
+      "cluster": "METODO",
+      "name": "Reel verticale a doppio schermo montato sul battito da registrazioni grezze",
+      "status": "probabile",
+      "desc": "Da una registrazione dello schermo della DAW e da una clip di una persona che ascolta, ricava le parti utili, allinea audio e video seguendo il cursore, unisce campione, chop e beat completo sui battiti, e rallenta e ricompone i cenni della testa (flusso ottico) perche' cadano sul tempo del brano; aggiunge il testo di apertura nella zona libera.",
+      "evidence": "reel-griselda (un reel esportato; sincronia dei cenni, giunzioni e clic misurati)",
+      "in": [
+        "file",
+        "audio",
+        "testo"
+      ],
+      "out": [
+        "file"
+      ],
+      "limits": "Un solo caso, con tempi e riquadri impostati su quel materiale; audio non ascoltato e risultato non ancora giudicato; se due pose sono troppo diverse la giunzione deforma l'immagine."
+    },
+    {
+      "id": "x_consigli_dischi_con_voto",
+      "cluster": "MUSICA",
+      "name": "Consigli giornalieri di dischi da riviste, filtrati sul voto Discogs, calcolati sul telefono",
+      "status": "probabile",
+      "desc": "Legge i feed di blog e riviste, controlla su Discogs che il voto sia vicino a quello di dischi di riferimento, evita ripetizioni e scrive una presentazione con un modello linguistico dotato di ricerca web; l'app funziona senza PC.",
+      "evidence": "digquotidiano (consigli calcolati sul telefono e presentazioni scritte con chiave vera)",
+      "in": [
+        "pagina_web",
+        "dati"
+      ],
+      "out": [
+        "testo",
+        "ui"
+      ],
+      "limits": "Aggiornamento solo all'apertura dell'app; limiti di consumo del servizio gratuito stretti; riproduzione audio nell'app mai provata sul telefono; una parte delle richieste di testo e' andata in timeout."
     }
   ],
-  "basis": "0f5fcc840bad9751"
+  "basis": "632ea07703215e07"
 }
