@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-30.0144",
-  "generated": "2026-11-30T01:44:21",
+  "version": "2026-11-30.0218",
+  "generated": "2026-11-30T02:18:09",
   "capabilities": [
     {
       "id": "a_mir",
@@ -1943,7 +1943,7 @@
       "name": "Consigliare film e serie recenti o di un range di anni giudicandoli per meccanismo narrativo, non per genere",
       "status": "ipotizzata",
       "desc": "Un pulsante genera consigli filtrati per tipo, periodo (ultimo mese, due mesi, range anni) e animazione: candidati da TMDB con date verificate, proposte di un modello con ricerca web ririsolte su TMDB, poi giudizio con un framework a nove firme narrative (verdetto forte/parziale/incerta, perche', attrito, cosa non si sa). Chiavi solo sul telefono.",
-      "evidence": "fidesflix, AI-Movie-Concierge",
+      "evidence": "fidesflix, AI-Movie-Concierge, sala (APK installato il 30/11/2026, filtro animazione e ricerca per atmosfera provati solo con servizi simulati)",
       "in": [
         "dati"
       ],
@@ -3075,5 +3075,5 @@
       "limits": "Scelta delle inquadrature manuale; materiale di terzi con rischio diritti; audio non ascoltato e giudizio non ancora ricevuto."
     }
   ],
-  "basis": "7654ee3c848f21cc"
+  "basis": "d02e32186a5e1489"
 }
