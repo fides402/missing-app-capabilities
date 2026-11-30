@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-29.0428",
-  "generated": "2026-11-29T04:28:26",
+  "version": "2026-11-30.0133",
+  "generated": "2026-11-30T01:33:40",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3024,7 +3024,40 @@
         "ui"
       ],
       "limits": "Aggiornamento solo all'apertura dell'app; limiti di consumo del servizio gratuito stretti; riproduzione audio nell'app mai provata sul telefono; una parte delle richieste di testo e' andata in timeout."
+    },
+    {
+      "id": "x_animazione_generativa_da_reference",
+      "cluster": "METODO",
+      "name": "Da un video di riferimento a un generatore di animazioni in loop",
+      "status": "probabile",
+      "desc": "Misura periodo, colori e moto di un'animazione, ne separa invarianti e variabili e le riproduce con un motore WebGL deterministico in cui ogni soggetto e' solo dati; uscita MP4 in loop.",
+      "evidence": "gradient-bodies (4 soggetti renderizzati e controllati su fogli di fotogrammi)",
+      "in": [
+        "file",
+        "dati"
+      ],
+      "out": [
+        "file",
+        "ui"
+      ],
+      "limits": "Solo solidi di rivoluzione piu' un tubo, senza audio; somiglianza e qualita' non ancora giudicate."
+    },
+    {
+      "id": "x_lettore_ebook_android",
+      "cluster": "APP",
+      "name": "Lettore EPUB/PDF Android con reimpaginazione e OCR",
+      "status": "dimostrata",
+      "desc": "Legge EPUB e PDF con impaginazione curata, scansiona il telefono, converte i PDF scansionati in testo con OCR sul dispositivo, indice e ricerca nel testo.",
+      "evidence": "bookshelf (apertura, paginazione, ripristino posizione, scansione e OCR verificati sul telefono)",
+      "in": [
+        "file"
+      ],
+      "out": [
+        "ui",
+        "testo"
+      ],
+      "limits": "Errori OCR sporadici; ricerca per concetti con AI mai provata sul telefono; animazione della pagina non giudicata."
     }
   ],
-  "basis": "632ea07703215e07"
+  "basis": "06adbcf3d14ef7af"
 }
