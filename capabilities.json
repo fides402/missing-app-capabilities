@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-30.0133",
-  "generated": "2026-11-30T01:33:40",
+  "version": "2026-11-30.0144",
+  "generated": "2026-11-30T01:44:21",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3057,7 +3057,23 @@
         "testo"
       ],
       "limits": "Errori OCR sporadici; ricerca per concetti con AI mai provata sul telefono; animazione della pagina non giudicata."
+    },
+    {
+      "id": "x_reel_da_brano_e_clip_a_tempo",
+      "cluster": "METODO",
+      "name": "Reel verticale da un brano e clip video, montato sui battiti",
+      "status": "probabile",
+      "desc": "Da un brano e video scaricati dal web produce un reel verticale: rileva le inquadrature, sceglie quelle senza scritte, le ritaglia, taglia sui battiti, aggiunge testo di apertura e look cinematografico.",
+      "evidence": "reel-danza-assassino (un reel di 25 s renderizzato, controllato su foglio di fotogrammi)",
+      "in": [
+        "file",
+        "testo"
+      ],
+      "out": [
+        "file"
+      ],
+      "limits": "Scelta delle inquadrature manuale; materiale di terzi con rischio diritti; audio non ascoltato e giudizio non ancora ricevuto."
     }
   ],
-  "basis": "06adbcf3d14ef7af"
+  "basis": "7654ee3c848f21cc"
 }
