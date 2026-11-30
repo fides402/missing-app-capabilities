@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-30.2147",
-  "generated": "2026-11-30T21:47:05",
+  "version": "2026-12-01.0001",
+  "generated": "2026-12-01T00:01:05",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3090,7 +3090,23 @@
       ],
       "evidence": "apiforge (prova completa in Chrome su sito di test e su un sito pubblico di ricerca, client e server MCP eseguiti)",
       "limits": "Vede solo le chiamate fatte durante la registrazione; verifiche anti-bot o richieste firmate in JavaScript possono bloccare il client; WebSocket e upload solo documentati; pannello e download non ancora usati dall'utente."
+    },
+    {
+      "id": "x_modifica_apk_dex",
+      "cluster": "APP",
+      "name": "Modifica di un'app Android senza sorgenti",
+      "status": "dimostrata",
+      "desc": "Parte dall'APK installato, aggiunge codice proprio (agganci smali e un dex in più), per esempio filtro di rete per domini e controllo del formato video, poi riallinea, rifirma e reinstalla.",
+      "evidence": "raiplay-mod",
+      "in": [
+        "file"
+      ],
+      "out": [
+        "file",
+        "ui"
+      ],
+      "limits": "Uso personale; firma diversa, quindi niente aggiornamenti dallo store e reinstallazione da zero; da rifare a ogni versione; non filtra WebView né librerie native; provata su una sola app, resa verificata solo dai log."
     }
   ],
-  "basis": "7b1c5b9fbaa7aa32"
+  "basis": "b6f6cb1cd091ee4d"
 }
