@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-30.0218",
-  "generated": "2026-11-30T02:18:09",
+  "version": "2026-11-30.2146",
+  "generated": "2026-11-30T21:46:24",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3073,7 +3073,24 @@
         "file"
       ],
       "limits": "Scelta delle inquadrature manuale; materiale di terzi con rischio diritti; audio non ascoltato e giudizio non ancora ricevuto."
+    },
+    {
+      "id": "x_api_da_traffico_browser",
+      "cluster": "INFRA",
+      "name": "Dal traffico di un sito a un kit API per un agente di sviluppo",
+      "status": "probabile",
+      "desc": "Estensione Chrome che registra le chiamate di un sito mentre lo si usa, le raggruppa in endpoint (anche GraphQL), ricostruisce da quale risposta arriva ogni token ed esporta specifica OpenAPI, client Python e server MCP, con le credenziali separate dalla documentazione.",
+      "in": [
+        "pagina_web"
+      ],
+      "out": [
+        "file",
+        "dati",
+        "testo"
+      ],
+      "evidence": "apiforge (prova completa in Chrome su sito di test e su un sito pubblico di ricerca, client e server MCP eseguiti)",
+      "limits": "Vede solo le chiamate fatte durante la registrazione; verifiche anti-bot o richieste firmate in JavaScript possono bloccare il client; WebSocket e upload solo documentati; pannello e download non ancora usati dall'utente."
     }
   ],
-  "basis": "d02e32186a5e1489"
+  "basis": "7b1c5b9fbaa7aa32"
 }
