@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-01.0001",
-  "generated": "2026-12-01T00:01:05",
+  "version": "2026-12-01.1438",
+  "generated": "2026-12-01T14:38:27",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3106,7 +3106,22 @@
         "ui"
       ],
       "limits": "Uso personale; firma diversa, quindi niente aggiornamenti dallo store e reinstallazione da zero; da rifare a ogni versione; non filtra WebView né librerie native; provata su una sola app, resa verificata solo dai log."
+    },
+    {
+      "id": "x_video_pieno_pizzico",
+      "cluster": "APP",
+      "name": "Estensione browser: video a schermo pieno col pizzico",
+      "status": "probabile",
+      "desc": "Estensione che, a schermo intero, ingrandisce il video di una pagina qualsiasi fino a eliminare le barre nere, con pizzico su touchscreen o trackpad e ritorno al formato originale.",
+      "evidence": "pinch-fill",
+      "in": [
+        "pagina_web"
+      ],
+      "out": [
+        "ui"
+      ],
+      "limits": "Provata solo su pagine di prova iniettando lo script, non su siti veri ne' con tocco vero; ritaglia parte dell'immagine; non riconosce barre incise nel video; su Android serve un browser che accetti estensioni."
     }
   ],
-  "basis": "b6f6cb1cd091ee4d"
+  "basis": "94f5ad88d0aa656b"
 }
