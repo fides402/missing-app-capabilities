@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-01.1438",
-  "generated": "2026-12-01T14:38:27",
+  "version": "2026-12-01.1759",
+  "generated": "2026-12-01T17:59:14",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3121,7 +3121,29 @@
         "ui"
       ],
       "limits": "Provata solo su pagine di prova iniettando lo script, non su siti veri ne' con tocco vero; ritaglia parte dell'immagine; non riconosce barre incise nel video; su Android serve un browser che accetti estensioni."
+    },
+    {
+      "id": "x_client_android_backend_sostituibile",
+      "cluster": "APP",
+      "name": "App Android nativa modulare con backend intermedio sostituibile e player Media3",
+      "status": "probabile",
+      "desc": "Client Kotlin/Compose a moduli con interfaccia Repository, contratto REST documentato, modalita' demo, automatica e remota, preferiti e cronologia locali e player Media3 (HLS/DASH, tracce, ripresa, episodio successivo). Server FastAPI con fornitori intercambiabili per catalogo e video e link a scadenza per i file propri.",
+      "in": [
+        "dati",
+        "file"
+      ],
+      "out": [
+        "ui"
+      ],
+      "evidence": [
+        "sipario"
+      ],
+      "limits": [
+        "Compilata, testata e installata, ma interfaccia e player mai provati dal vivo",
+        "DRM mai provato; niente download offline",
+        "Solo contenuti propri, con licenza o a licenza libera"
+      ]
     }
   ],
-  "basis": "94f5ad88d0aa656b"
+  "basis": "ddda484d2a279d24"
 }
