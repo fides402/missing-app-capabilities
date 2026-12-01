@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-01.1759",
-  "generated": "2026-12-01T17:59:14",
+  "version": "2026-12-02.0020",
+  "generated": "2026-12-02T00:20:25",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3143,7 +3143,28 @@
         "DRM mai provato; niente download offline",
         "Solo contenuti propri, con licenza o a licenza libera"
       ]
+    },
+    {
+      "id": "infra_proxy_openai_chatgpt",
+      "cluster": "INFRA",
+      "status": "dimostrata",
+      "name": "Usare ChatGPT come modello di uno strumento che parla l'API OpenAI (agente di codice)",
+      "desc": "Proxy locale compatibile con l'API di chat di OpenAI che inoltra a chatgpt.com con la sessione dell'utente (cookie da file, controllo anti-bot con prova di lavoro, TLS da browser). Le chiamate a strumenti, che ChatGPT non ha, sono emulate: la conversazione diventa un solo prompt e il modello risponde con blocchi riconvertiti in chiamate OpenAI. Il prompt viene compresso per stare nel limite di lunghezza. Verificato il 02/12/2026 con un agente di codice da riga di comando: lettura, scrittura e modifica di file ed esecuzione di comandi in sequenza.",
+      "in": [
+        "testo",
+        "dati"
+      ],
+      "out": [
+        "testo",
+        "dati"
+      ],
+      "evidence": [
+        "opencode-gpt",
+        "omi-gpt",
+        "bookfeed-gpt"
+      ],
+      "limits": "Provato col CLI dell'agente, non dall'interfaccia grafica; ogni richiesta e' una chat nuova che rimanda tutta la cronologia, quindi lenta nelle sessioni lunghe; niente immagini; limite di lunghezza del messaggio non misurato; automatizzare chatgpt.com con cookie viola i termini di servizio e puo' far bloccare l'account."
     }
   ],
-  "basis": "ddda484d2a279d24"
+  "basis": "efc49c8678a392df"
 }
