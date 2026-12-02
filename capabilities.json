@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-02.2004",
-  "generated": "2026-12-02T20:04:50",
+  "version": "2026-12-02.2139",
+  "generated": "2026-12-02T21:39:15",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3182,7 +3182,24 @@
         "ui"
       ],
       "limits": "I transcript passano da un sito terzo che blocca le richieste non da browser; video senza sottotitoli esclusi; app mai provata sul telefono ne' con una conversazione vera; ChatGPT via cookie puo' far limitare l'account."
+    },
+    {
+      "id": "x_loops_meter_aware_beat_als",
+      "cluster": "AUDIO",
+      "name": "Loop chop dal telefono + drum loop nel metro giusto -> beat arrangiato in Ableton",
+      "status": "probabile",
+      "desc": "Prende loop gia' generati sul telefono, ne misura il metro vero (anche 6/8 quando il nome dice 4/4), sceglie dalla libreria un drum loop dello stesso metro (filtro terzine + punteggio di compatibilita'), allinea il groove suonato a mano del sample al break quantizzato per evitare flam, e scrive un progetto Ableton arrangiato a sezioni con clip warpate e marker.",
+      "evidence": "ted-taylor-beat (loop SOLCHOP + break 6/8 da sonicfit, .als in 3/4 aperto in Live, render ricavato dal .als, scarti dei rullanti misurati), sonicfit, solchop, beat2als",
+      "in": [
+        "audio",
+        "file"
+      ],
+      "out": [
+        "audio",
+        "file"
+      ],
+      "limits": "Mai ascoltato: arrangiamento e scelta del break non giudicati a orecchio; sonicfit da solo non legge il metro (serve il filtro); resta qualche scarto di 30-40 ms dove il batterista originale e' in ritardo."
     }
   ],
-  "basis": "b7533fb7550458f7"
+  "basis": "3cc26dc421618513"
 }
