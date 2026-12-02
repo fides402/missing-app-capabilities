@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-02.0020",
-  "generated": "2026-12-02T00:20:25",
+  "version": "2026-12-02.2004",
+  "generated": "2026-12-02T20:04:50",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3164,7 +3164,25 @@
         "bookfeed-gpt"
       ],
       "limits": "Provato col CLI dell'agente, non dall'interfaccia grafica; ogni richiesta e' una chat nuova che rimanda tutta la cronologia, quindi lenta nelle sessioni lunghe; niente immagini; limite di lunghezza del messaggio non misurato; automatizzare chatgpt.com con cookie viola i termini di servizio e puo' far bloccare l'account."
+    },
+    {
+      "id": "x_canale_youtube_in_consulente",
+      "cluster": "AI",
+      "name": "Interi canali YouTube trasformati in un consulente in chat",
+      "status": "probabile",
+      "desc": "Elenca i video lunghi di uno o piu' canali (shorts esclusi), ne scarica i transcript, li unisce in un unico testo con una sintesi in italiano e li mette dentro un'app Android di chat con ChatGPT: recupero dei brani pertinenti con citazioni al secondo del video, allegati (immagini, PDF, testo) e memorie sull'utente che l'app impara dalle conversazioni.",
+      "evidence": "torresgpt (116 video di due canali sul business dei type beat; app Sauce, caricamento immagini su ChatGPT verificato)",
+      "in": [
+        "pagina_web",
+        "testo",
+        "file"
+      ],
+      "out": [
+        "testo",
+        "ui"
+      ],
+      "limits": "I transcript passano da un sito terzo che blocca le richieste non da browser; video senza sottotitoli esclusi; app mai provata sul telefono ne' con una conversazione vera; ChatGPT via cookie puo' far limitare l'account."
     }
   ],
-  "basis": "efc49c8678a392df"
+  "basis": "b7533fb7550458f7"
 }
