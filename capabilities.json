@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-03.1250",
-  "generated": "2026-12-03T12:50:54",
+  "version": "2026-12-03.1734",
+  "generated": "2026-12-03T17:34:21",
   "capabilities": [
     {
       "id": "a_mir",
@@ -2667,7 +2667,7 @@
       "cluster": "APP",
       "name": "Catalogo e player video in stile Netflix con gesti, skip intro, velocita', episodi e ripresa",
       "status": "probabile",
-      "desc": "App Android con catalogo da TMDB (hero, righe, Top 10, continua a guardare, dettaglio con episodi) e player orizzontale a schermo intero: doppio tap +-10 s, luminosita'/volume a scorrimento, blocco, velocita', audio e sottotitoli, prossimo episodio. Riproduce trailer, film open source o link HLS/MP4 incollati dall'utente per contenuti che ha il diritto di guardare.",
+      "desc": "App Android con catalogo da TMDB (hero, righe, Top 10, continua a guardare, dettaglio con episodi) e player orizzontale a schermo intero: doppio tap +-10 s, luminosita'/volume a scorrimento, blocco, velocita', audio e sottotitoli, prossimo episodio. Riproduce trailer, film open source o link HLS/MP4 incollati dall'utente per contenuti che ha il diritto di guardare. Dal 03/12/2026 il player gestisce anche HLS (hls.js) e DASH (dash.js) con scelta di qualita' e tracce audio, tramite un proxy interno all'app che aggiunge gli header del sito e risolve le playlist; i flussi con DRM vengono rifiutati.",
       "evidence": "netflix-plus",
       "in": [
         "dati"
@@ -2675,7 +2675,24 @@
       "out": [
         "ui"
       ],
-      "limits": "Compilata e avviata sul telefono, ma player e gesti mai provati dal vivo; download non implementato; nessuna sorgente di streaming inclusa oltre a trailer e film Blender."
+      "limits": "Verificati sul telefono solo flussi di prova pubblici (HLS 720p, DASH, MP4 con salto avanti); gesti mai provati dal vivo; download non implementato."
+    },
+    {
+      "id": "a_collega_sito_video",
+      "cluster": "AI",
+      "status": "ipotizzata",
+      "name": "Collegare un sito di video aperti incollando solo l'URL",
+      "desc": "L'app apre il sito in una WebView nascosta, raccoglie pagina e chiamate di rete e fa scrivere a ChatGPT (sessione dell'utente) una ricetta JSON per catalogo, ricerca, scheda e flusso; la collauda e rimanda gli errori a ChatGPT fino a 3 volte. Se il sito pubblica un catalog.json il collegamento e' immediato, senza ChatGPT. I titoli compaiono in Home e in Cerca e si aprono nel player interno.",
+      "evidence": "netflix-plus",
+      "in": [
+        "testo",
+        "pagina_web"
+      ],
+      "out": [
+        "dati",
+        "ui"
+      ],
+      "limits": "Mai provato un collegamento completo su un sito vero (solo test automatici dell'interprete e del catalogo); non decodifica player offuscati ne' aggira token o controlli Referer; ChatGPT via cookie viola i termini del servizio."
     },
     {
       "id": "a_moodboard_ventaglio_mappa",
@@ -3217,5 +3234,5 @@
       "limits": "Mai ascoltato: il gusto resta dell'utente; il controllo 'mai campionato' vale solo per cio' che WhoSampled conosce; senza separazione non sa dove canta la voce."
     }
   ],
-  "basis": "04d64bdfe4405659"
+  "basis": "f649755892ccd453"
 }
