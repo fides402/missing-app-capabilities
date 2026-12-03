@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-02.2139",
-  "generated": "2026-12-02T21:39:15",
+  "version": "2026-12-03.1132",
+  "generated": "2026-12-03T11:32:30",
   "capabilities": [
     {
       "id": "a_mir",
@@ -131,7 +131,7 @@
       "name": "Progetti Ableton da codice",
       "status": "dimostrata",
       "desc": "Genera un Live Set .als apribile, con stem, one-shot e chop già in griglia.",
-      "evidence": "beat2als, chopmind",
+      "evidence": "beat2als, chopmind, ted-taylor-beat e wonderful-beat (loop SOLCHOP dal telefono -> arrangiamento .als warpato)",
       "in": [
         "audio",
         "midi"
@@ -3201,5 +3201,5 @@
       "limits": "Mai ascoltato: arrangiamento e scelta del break non giudicati a orecchio; sonicfit da solo non legge il metro (serve il filtro); resta qualche scarto di 30-40 ms dove il batterista originale e' in ritardo."
     }
   ],
-  "basis": "3cc26dc421618513"
+  "basis": "85f51498022343ba"
 }
