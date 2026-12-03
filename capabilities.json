@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-03.2030",
-  "generated": "2026-12-03T20:30:46",
+  "version": "2026-12-03.2048",
+  "generated": "2026-12-03T20:48:59",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3232,7 +3232,24 @@
         "file"
       ],
       "limits": "Mai ascoltato: il gusto resta dell'utente; il controllo 'mai campionato' vale solo per cio' che WhoSampled conosce; senza separazione non sa dove canta la voce."
+    },
+    {
+      "id": "x_ableton_chat_device_m4l",
+      "cluster": "AUDIO",
+      "name": "Chat ChatGPT dentro Ableton Live che legge e modifica il progetto (device Max for Live)",
+      "status": "dimostrata",
+      "desc": "Un device Max for Live generato da codice legge tutto il set (tracce, plugin e parametri, clip e note con analisi di tonalita' e timing), scrive o modifica clip MIDI senza quantizzare, crea clip, da' consigli, annulla ogni modifica; gioco della moviola: prima la performance a parole battuta per battuta, poi la clip. I CC vengono salvati per clip e suonati dal device in sincrono (l'API di Live 12.2 non permette inviluppi nelle clip) oppure esportati in .mid.",
+      "evidence": "moviola-m4l (provato in Live 12.2.7: lettura progetto, note scritte e annullate, CC emessi in riproduzione, moviola e clip scritte con ChatGPT vero), opencode-gpt, rallenti",
+      "in": [
+        "testo"
+      ],
+      "out": [
+        "midi",
+        "file",
+        "testo"
+      ],
+      "limits": "CC mai ascoltati su uno strumento vero; CC solo per clip della Session View; niente automazione dei parametri dei plugin; dipende dalla sessione ChatGPT dell'utente via proxy; ogni risposta 30-45 s."
     }
   ],
-  "basis": "906cd1eb1278e5b8"
+  "basis": "4952f52f3f9bebba"
 }
