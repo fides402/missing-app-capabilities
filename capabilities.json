@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-03.1734",
-  "generated": "2026-12-03T17:34:21",
+  "version": "2026-12-03.1803",
+  "generated": "2026-12-03T18:03:17",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3185,10 +3185,10 @@
     {
       "id": "x_canale_youtube_in_consulente",
       "cluster": "AI",
-      "name": "Interi canali YouTube trasformati in un consulente in chat",
+      "name": "Interi canali YouTube o un singolo corso lungo trasformati in un consulente in chat",
       "status": "probabile",
-      "desc": "Elenca i video lunghi di uno o piu' canali (shorts esclusi), ne scarica i transcript, li unisce in un unico testo con una sintesi in italiano e li mette dentro un'app Android di chat con ChatGPT: recupero dei brani pertinenti con citazioni al secondo del video, allegati (immagini, PDF, testo) e memorie sull'utente che l'app impara dalle conversazioni.",
-      "evidence": "torresgpt (116 video di due canali sul business dei type beat; app Sauce, caricamento immagini su ChatGPT verificato)",
+      "desc": "Elenca i video lunghi di uno o piu' canali (shorts esclusi) oppure prende un solo video-corso di ore, ne scarica i transcript, li distilla con subagent in note per tema e in un playbook, li unisce in un unico testo con una sintesi in italiano e li mette dentro un'app Android di chat con ChatGPT: recupero dei brani pertinenti con citazioni al secondo del video, allegati (immagini, PDF, testo) e memorie sull'utente che l'app impara dalle conversazioni.",
+      "evidence": "torresgpt (116 video di due canali sul business dei type beat; app Sauce, caricamento immagini su ChatGPT verificato); samplesauce (corso di 5h43 sulla vendita di sample pack, sottotitoli automatici via yt-dlp; app Bottega installata sul telefono)",
       "in": [
         "pagina_web",
         "testo",
@@ -3198,7 +3198,7 @@
         "testo",
         "ui"
       ],
-      "limits": "I transcript passano da un sito terzo che blocca le richieste non da browser; video senza sottotitoli esclusi; app mai provata sul telefono ne' con una conversazione vera; ChatGPT via cookie puo' far limitare l'account."
+      "limits": "I transcript passano da un sito terzo che blocca le richieste non da browser, o dai sottotitoli automatici (nomi storpiati); video senza sottotitoli esclusi; playbook distillato in automatico e controllato solo a campione; app mai provate con una conversazione vera; ChatGPT via cookie puo' far limitare l'account."
     },
     {
       "id": "x_loops_meter_aware_beat_als",
@@ -3234,5 +3234,5 @@
       "limits": "Mai ascoltato: il gusto resta dell'utente; il controllo 'mai campionato' vale solo per cio' che WhoSampled conosce; senza separazione non sa dove canta la voce."
     }
   ],
-  "basis": "f649755892ccd453"
+  "basis": "6fad91c82ca1c160"
 }
