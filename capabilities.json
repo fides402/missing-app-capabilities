@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-03.1803",
-  "generated": "2026-12-03T18:03:17",
+  "version": "2026-12-03.2016",
+  "generated": "2026-12-03T20:16:23",
   "capabilities": [
     {
       "id": "a_mir",
@@ -2223,7 +2223,7 @@
       "cluster": "APP",
       "name": "SOLCHOP: app che da un link genera loop chop",
       "status": "dimostrata",
-      "desc": "APK Android (Capacitor) che da un link YouTube o Spotify, via backend sul PC, scarica il WAV, genera 10 loop seamless, ne genera altri 10 senza riusare i chop, li fa ascoltare in loop e li salva da soli in Music/SOLCHOP sul telefono.",
+      "desc": "APK Android (Capacitor) che da un link YouTube o Spotify, via backend sul PC, scarica il WAV, genera 10 loop seamless, ne genera altri 10 senza riusare i chop, li fa ascoltare in loop e li salva da soli in Music/SOLCHOP sul telefono. Modalita' ChatGPT attivabile: il brano trascritto in simboli (accordi, basso, livelli per battuta) va a ChatGPT, che propone la forma dei loop; il motore la verifica, con A/B cieco tieni/scarta contro il motore.",
       "evidence": "solchop (APK installata, 30 WAV salvati sul telefono, backend FastAPI 8256, UI da copertina di riferimento)",
       "in": [
         "testo"
@@ -2233,7 +2233,7 @@
         "file",
         "audio"
       ],
-      "limits": "Serve il PC con il backend acceso (Tailscale fuori casa); Spotify solo tramite ricerca su YouTube; i loop non sono stati ascoltati."
+      "limits": "Serve il PC con il backend acceso (Tailscale fuori casa); Spotify solo tramite ricerca su YouTube; i loop non sono stati ascoltati. Modalita' ChatGPT mai provata con una risposta vera ne' sul telefono; accordi stimati dal chroma poco affidabili; nessun verdetto d'ascolto."
     },
     {
       "id": "x_microfonaggio_virtuale_sala",
@@ -3234,5 +3234,5 @@
       "limits": "Mai ascoltato: il gusto resta dell'utente; il controllo 'mai campionato' vale solo per cio' che WhoSampled conosce; senza separazione non sa dove canta la voce."
     }
   ],
-  "basis": "6fad91c82ca1c160"
+  "basis": "877a275d550b49b1"
 }
