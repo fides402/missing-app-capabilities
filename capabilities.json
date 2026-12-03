@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-03.1132",
-  "generated": "2026-12-03T11:32:30",
+  "version": "2026-12-03.1250",
+  "generated": "2026-12-03T12:50:54",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3199,7 +3199,23 @@
         "file"
       ],
       "limits": "Mai ascoltato: arrangiamento e scelta del break non giudicati a orecchio; sonicfit da solo non legge il metro (serve il filtro); resta qualche scarto di 30-40 ms dove il batterista originale e' in ritardo."
+    },
+    {
+      "id": "x_web_dig_sample_beat_als",
+      "cluster": "AUDIO",
+      "name": "Sample raro trovato sul web + drum loop -> beat arrangiato in Ableton",
+      "status": "probabile",
+      "desc": "Cerca su YouTube brani poco ascoltati (colonne sonore, soul privati), controlla che non risultino campionati, misura tempo, tonalita', metro, fase del 1 e accordi per battuta, sceglie finestre di 4-8 battute contigue che chiudono bene, trova nella libreria un drum loop compatibile, allinea il groove e scrive un progetto Ableton arrangiato a sezioni (solo sample e batteria, varispeed).",
+      "evidence": "alfredo-beat (Francarol Blue Mirage + break da sonicfit, .als a 78 BPM aperto in Live, render ricavato dal .als, allineamento misurato), sonicfit, beat2als, bluesky-chops",
+      "in": [
+        "testo"
+      ],
+      "out": [
+        "audio",
+        "file"
+      ],
+      "limits": "Mai ascoltato: il gusto resta dell'utente; il controllo 'mai campionato' vale solo per cio' che WhoSampled conosce; senza separazione non sa dove canta la voce."
     }
   ],
-  "basis": "85f51498022343ba"
+  "basis": "04d64bdfe4405659"
 }
