@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04.2051",
-  "generated": "2026-12-04T20:51:58",
+  "version": "2026-12-05.0018",
+  "generated": "2026-12-05T00:18:51",
   "capabilities": [
     {
       "id": "a_mir",
@@ -2958,7 +2958,8 @@
       "status": "probabile",
       "desc": "Richiesta interna di un sito di trascrizioni ricavata con reverse engineering, con riserva sui sottotitoli presi dal player di YouTube.",
       "evidence": [
-        "vaglio"
+        "vaglio",
+        "ytchat"
       ],
       "in": [
         "testo"
@@ -3331,7 +3332,24 @@
         "ui"
       ],
       "limits": "Email inviate a mano (nessuna integrazione), audio della demo e anteprima mai ascoltati, punteggio di pulizia e categorie euristici, ChatGPT mai provato in quest'app, regole e cifre del corso non verificate."
+    },
+    {
+      "id": "x_chat_sul_video_youtube",
+      "cluster": "APP",
+      "name": "Estensione browser: chat sul video YouTube che stai guardando",
+      "status": "probabile",
+      "desc": "Pannello a destra della pagina del video: domande libere, risposte di ChatGPT (sessione del browser, senza chiave API) basate sul transcript, con i minuti citati cliccabili che spostano il video; chat salvata per video.",
+      "evidence": "ytchat (transcript e ChatGPT con continuazione della conversazione provati separatamente in Chrome vero; pannello provato su pagina finta)",
+      "in": [
+        "pagina_web",
+        "testo"
+      ],
+      "out": [
+        "testo",
+        "ui"
+      ],
+      "limits": "Estensione intera mai caricata in Chrome; interfacce non ufficiali che possono cambiare; serve un transcript disponibile e l'accesso a ChatGPT nel browser; apre schede di servizio in secondo piano."
     }
   ],
-  "basis": "d35f0191f4821f9b"
+  "basis": "c9cdbe324ddbfbc9"
 }
