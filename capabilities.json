@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04.1437",
-  "generated": "2026-12-04T14:37:51",
+  "version": "2026-12-04.1511",
+  "generated": "2026-12-04T15:11:50",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3296,7 +3296,23 @@
         "ui"
       ],
       "limits": "Mai provato con ChatGPT vero ne' sul telefono: la qualita' delle figure dipende da come il modello usa le forme; figure solo geometriche piatte; lettering generato da codice; automatizzare chatgpt.com viola i suoi termini."
+    },
+    {
+      "id": "x_video_color_grading_da_palette",
+      "cluster": "APP",
+      "name": "Video + immagine di riferimento -> color grading con la palette dell'immagine, anteprima dal vivo ed export 1080p",
+      "status": "ipotizzata",
+      "desc": "App Android nativa (Kotlin/Compose, Media3): estrae la palette dei colori dall'immagine (o da 36 preset) e da 12 fotogrammi del video (k-means in OKLab), costruisce una LUT 3D adattiva che porta ogni famiglia di colori del video sul colore di palette corrispondente; anteprima in tempo reale con shader OpenGL identico a quello dell'export, tieni premuto per l'originale; export H.264 1080p ad alto bitrate per Instagram nella galleria.",
+      "evidence": "tinta (algoritmo verificato a occhio in Python su fotogrammi reali; app installata e avviata, anteprima GL riceve fotogrammi senza errori)",
+      "in": [
+        "file"
+      ],
+      "out": [
+        "file",
+        "ui"
+      ],
+      "limits": "Mai provati sul telefono l'aspetto dell'anteprima e l'export; con reference quasi neutre l'effetto e' lieve; un solo grading per tutto il video (non per scena); preset scritti a mano."
     }
   ],
-  "basis": "1d9a5035f7ebb8c0"
+  "basis": "8e8491ba918d6ab3"
 }
