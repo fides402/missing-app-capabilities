@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04.0223",
-  "generated": "2026-12-04T02:23:09",
+  "version": "2026-12-04.0407",
+  "generated": "2026-12-04T04:07:33",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3264,7 +3264,23 @@
         "ui"
       ],
       "limits": "Solo ritocchi visivi sopra l'app, non ne cambia il comportamento; mai verificata a schermo con Instagram aperta; i tasti scuri richiesti dall'app potrebbero sparire sul nero; serve il permesso di accessibilita'."
+    },
+    {
+      "id": "x_disco_da_punto_mappa",
+      "cluster": "MUSICA",
+      "name": "Consigliare un disco reale di un punto preciso del mondo filtrato per anni, genere, mood e rarita'",
+      "status": "probabile",
+      "desc": "Mappa vettoriale libera (senza dati Google) -> punto toccato letto a livello di quartiere/citta'/regione -> ChatGPT sceglie i generi di quel posto e quegli anni (solo nomi presenti in un catalogo di 8.282 generi) -> API di Chosic ricostruita restituisce brani filtrati per mood (chill, sleep, sad, happy...) e anni, con popolarita' Spotify usata come livello di rarita' -> ChatGPT sceglie il disco piu' legato al punto; copertina vera, nessuna ripetizione, apertura nel player musicale o su YouTube.",
+      "evidence": "vinilmondo",
+      "in": [
+        "dati"
+      ],
+      "out": [
+        "dati",
+        "ui"
+      ],
+      "limits": "Chosic verificato sul telefono; ChatGPT richiede una sessione con cookie validi (token revocato al primo test); qualita' dei consigli mai giudicata; automatizzare chatgpt.com e chosic.com viola i loro termini."
     }
   ],
-  "basis": "f2be01e2505b5a35"
+  "basis": "2560cd6357d9700b"
 }
