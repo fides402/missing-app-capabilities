@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04.0159",
-  "generated": "2026-12-04T01:59:50",
+  "version": "2026-12-04.0223",
+  "generated": "2026-12-04T02:23:09",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3266,5 +3266,5 @@
       "limits": "Solo ritocchi visivi sopra l'app, non ne cambia il comportamento; mai verificata a schermo con Instagram aperta; i tasti scuri richiesti dall'app potrebbero sparire sul nero; serve il permesso di accessibilita'."
     }
   ],
-  "basis": "9c63220dd200c88e"
+  "basis": "f2be01e2505b5a35"
 }
