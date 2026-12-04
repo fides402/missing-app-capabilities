@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04.0407",
-  "generated": "2026-12-04T04:07:33",
+  "version": "2026-12-04.1429",
+  "generated": "2026-12-04T14:29:57",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3280,7 +3280,23 @@
         "ui"
       ],
       "limits": "Chosic verificato sul telefono; ChatGPT richiede una sessione con cookie validi (token revocato al primo test); qualita' dei consigli mai giudicata; automatizzare chatgpt.com e chosic.com viola i loro termini."
+    },
+    {
+      "id": "x_libro_consigli_poster_riso",
+      "cluster": "APP",
+      "name": "Libro -> un poster risograph per ogni consiglio, mai lo stesso consiglio due volte",
+      "status": "ipotizzata",
+      "desc": "APK Capacitor: legge PDF/EPUB/DOCX/TXT in locale; ChatGPT (sessione via cookie) sceglie dal libro un consiglio mai usato (elenco dei consigli gia' usati nel prompt + controllo locale di somiglianza) e scrive una ricetta JSON (testo a zig-zag, figura fatta di forme geometriche, gesto, inchiostri); un motore deterministico in JavaScript, port di una grammatica di poster riso misurata (4 strati, scalini di registro, lettering modificato, sovrastampa), la stampa in PNG 2000x2828 nella cartella del libro. Testo sul poster in italiano o inglese per libro.",
+      "evidence": "riso (motore JS confrontato con l'originale Python: risultato praticamente identico; giro completo provato con ChatGPT simulato)",
+      "in": [
+        "file"
+      ],
+      "out": [
+        "file",
+        "ui"
+      ],
+      "limits": "Mai provato con ChatGPT vero ne' sul telefono: la qualita' delle figure dipende da come il modello usa le forme; figure solo geometriche piatte; lettering generato da codice; automatizzare chatgpt.com viola i suoi termini."
     }
   ],
-  "basis": "2560cd6357d9700b"
+  "basis": "c41915c3ab7a99ad"
 }
