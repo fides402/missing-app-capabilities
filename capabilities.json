@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04.1429",
-  "generated": "2026-12-04T14:29:57",
+  "version": "2026-12-04.1437",
+  "generated": "2026-12-04T14:37:51",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3298,5 +3298,5 @@
       "limits": "Mai provato con ChatGPT vero ne' sul telefono: la qualita' delle figure dipende da come il modello usa le forme; figure solo geometriche piatte; lettering generato da codice; automatizzare chatgpt.com viola i suoi termini."
     }
   ],
-  "basis": "c41915c3ab7a99ad"
+  "basis": "1d9a5035f7ebb8c0"
 }
