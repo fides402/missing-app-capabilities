@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-03.2048",
-  "generated": "2026-12-03T20:48:59",
+  "version": "2026-12-04.0159",
+  "generated": "2026-12-04T01:59:50",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3249,7 +3249,22 @@
         "testo"
       ],
       "limits": "CC mai ascoltati su uno strumento vero; CC solo per clip della Session View; niente automazione dei parametri dei plugin; dipende dalla sessione ChatGPT dell'utente via proxy; ogni risposta 30-45 s."
+    },
+    {
+      "id": "x_android_overlay_altra_app",
+      "cluster": "APP",
+      "name": "Correggere l'aspetto di un'app Android altrui senza modificarla (overlay guidato dall'accessibilita')",
+      "status": "probabile",
+      "desc": "Un servizio di accessibilita' capisce quale app e' in primo piano e dove stanno le barre di sistema; una finestra sovrapposta non toccabile corregge l'aspetto (es. sfondo nero sotto i tasti di navigazione di Instagram diventata trasparente). L'app originale resta quella del Play Store, quindi la correzione sopravvive ai suoi aggiornamenti. Permessi attivabili via adb.",
+      "evidence": "igbarra",
+      "in": [
+        "any"
+      ],
+      "out": [
+        "ui"
+      ],
+      "limits": "Solo ritocchi visivi sopra l'app, non ne cambia il comportamento; mai verificata a schermo con Instagram aperta; i tasti scuri richiesti dall'app potrebbero sparire sul nero; serve il permesso di accessibilita'."
     }
   ],
-  "basis": "4952f52f3f9bebba"
+  "basis": "9c63220dd200c88e"
 }
