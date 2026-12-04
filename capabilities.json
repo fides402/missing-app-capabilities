@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04.1511",
-  "generated": "2026-12-04T15:11:50",
+  "version": "2026-12-04.2051",
+  "generated": "2026-12-04T20:51:58",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3312,7 +3312,26 @@
         "ui"
       ],
       "limits": "Mai provati sul telefono l'aspetto dell'anteprima e l'export; con reference quasi neutre l'effetto e' lieve; un solo grading per tutto il video (non per scena); preset scritti a mano."
+    },
+    {
+      "id": "x_sample_pack_launch_planner",
+      "cluster": "APP",
+      "name": "Cartella di un sample pack -> offerta, demo gratuita, testi di vendita, piano di lancio ed email del giorno",
+      "status": "probabile",
+      "desc": "App desktop che esegue il metodo di un corso sulla vendita di sample pack: analizza la cartella del kit (categorie, BPM/tonalita' dai nomi, misure audio), calcola il prezzo dai voti dell'equazione del valore, propone nomi, compone bonus e value breakdown, sceglie da sola il 10-15% dei suoni per la demo gratuita (pulizia + varieta') ed esporta ZIP e anteprima MP3, scrive i testi della pagina, genera il calendario di lancio in tre fasi e i saldi dell'anno, calcola per ogni contatto quale email mandare a mano oggi, diagnostica la leva debole (visite, conversione, spesa media). ChatGPT facoltativo per riscritture.",
+      "evidence": "lancio (percorso completo provato su un kit di prova da 90 suoni: demo, anteprima, piano da 43 voci, sequenze email, diagnosi)",
+      "in": [
+        "file",
+        "testo",
+        "dati"
+      ],
+      "out": [
+        "file",
+        "testo",
+        "ui"
+      ],
+      "limits": "Email inviate a mano (nessuna integrazione), audio della demo e anteprima mai ascoltati, punteggio di pulizia e categorie euristici, ChatGPT mai provato in quest'app, regole e cifre del corso non verificate."
     }
   ],
-  "basis": "8e8491ba918d6ab3"
+  "basis": "d35f0191f4821f9b"
 }
