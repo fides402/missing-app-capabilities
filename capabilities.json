@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05.1557",
-  "generated": "2026-12-05T15:57:22",
+  "version": "2026-12-05.1719",
+  "generated": "2026-12-05T17:19:47",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3386,7 +3386,25 @@
         "rovista"
       ],
       "limits": "Fluidita' dell'animazione giudicata solo su fotogrammi, non a occhio sulla finestra; dischi che YouTube non da' in streaming vengono saltati; nessun installer, gira dal repo."
+    },
+    {
+      "id": "x_ricerca_tendenze_social_da_youtube",
+      "cluster": "METODO",
+      "name": "Cosa funziona adesso su una piattaforma social: decine di video YouTube recenti letti per intero + fonti ufficiali -> report con fonti al minuto e idee di strumenti",
+      "status": "dimostrata",
+      "desc": "Ricerca YouTube per data su piu' query, filtro dei video lunghi degli ultimi mesi, transcript completi in blocco da browser vero, sintesi per tema in parallelo (algoritmo, format, hook, vendita, strumenti, contraddizioni, compiti manuali dei creator) con ogni affermazione legata a video e minuto, verifica separata sulle pagine ufficiali della piattaforma (confermato / smentito / non verificato), poi idee di strumenti mirate ai buchi lasciati dagli strumenti gia' costruiti, con stima di costo.",
+      "evidence": [
+        "ig-ricerca-2026-12"
+      ],
+      "in": [
+        "testo"
+      ],
+      "out": [
+        "testo",
+        "file"
+      ],
+      "limits": "Fatto una volta, su Instagram (31 video set-dic 2026). La ricerca di YouTube con yt-dlp viene bloccata dopo qualche centinaio di richieste; i numeri dei creator restano non verificabili; alcune pagine ufficiali caricate via JavaScript non si aprono. Le idee di app non sono state costruite ne' provate."
     }
   ],
-  "basis": "826cd11ccaaa365f"
+  "basis": "5a13069a0e0e4859"
 }
