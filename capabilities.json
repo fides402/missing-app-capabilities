@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05.0018",
-  "generated": "2026-12-05T00:18:51",
+  "version": "2026-12-05.0157",
+  "generated": "2026-12-05T01:57:27",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3349,7 +3349,25 @@
         "ui"
       ],
       "limits": "Estensione intera mai caricata in Chrome; interfacce non ufficiali che possono cambiare; serve un transcript disponibile e l'accesso a ChatGPT nel browser; apre schede di servizio in secondo piano."
+    },
+    {
+      "id": "x_produttori_di_successo_tra_follower",
+      "cluster": "METODO",
+      "name": "Dai follower di un account Instagram ai produttori che vendono e funzionano sui social, con link cliccabili",
+      "status": "dimostrata",
+      "desc": "Dal browser gia' loggato: cerca parole chiave (beats, prod, kits, samples, loops...) nella lista follower di un account, legge follower, post e bio di ogni candidato dalla pagina del profilo, misura le visualizzazioni degli ultimi ~12 reel (mediana, migliore, views/follower), riconosce chi vende sample, kit o beat da bio e link, e consegna CSV e pagina HTML filtrabile e ordinabile.",
+      "in": [
+        "testo"
+      ],
+      "out": [
+        "dati",
+        "pagina_web"
+      ],
+      "evidence": [
+        "halfway-followers"
+      ],
+      "limits": "Trova solo chi ha le parole chiave nel nome; non scorre tutta la lista. 'Vende' e' dedotto da bio e link, non dai negozi. Usa l'account vero dell'utente: va fatto lento (circa 700 pagine in 2 ore senza blocchi in una prova). Le views compaiono solo in una scheda visibile."
     }
   ],
-  "basis": "c9cdbe324ddbfbc9"
+  "basis": "9dbbd7aa7320a104"
 }
