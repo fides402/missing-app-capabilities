@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05.1719",
-  "generated": "2026-12-05T17:19:47",
+  "version": "2026-12-05.2109",
+  "generated": "2026-12-05T21:09:52",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3404,7 +3404,28 @@
         "file"
       ],
       "limits": "Fatto una volta, su Instagram (31 video set-dic 2026). La ricerca di YouTube con yt-dlp viene bloccata dopo qualche centinaio di richieste; i numeri dei creator restano non verificabili; alcune pagine ufficiali caricate via JavaScript non si aprono. Le idee di app non sono state costruite ne' provate."
+    },
+    {
+      "id": "x_reel_promo_cassa_catalogo",
+      "cluster": "APP",
+      "name": "Reel promozionale da un catalogo di prodotti: cassa di vinili 3D che si ferma su un prodotto, sample che parte, specifiche e invito al link",
+      "status": "dimostrata",
+      "desc": "Copertine e pagine dei propri prodotti (sample pack) -> reel 1080x1920 renderizzato fotogramma per fotogramma: la cassa 3D scorre con fruscio sintetizzato da grani della propria libreria, si ferma su un prodotto, parte un suo sample, compaiono nome e invito al link in bio.",
+      "in": [
+        "pagina_web",
+        "audio",
+        "file"
+      ],
+      "out": [
+        "file"
+      ],
+      "evidence": [
+        "reel-rovista-kits",
+        "rovista",
+        "bml-kits-page"
+      ],
+      "limits": "Render lento (~1 fotogramma/s). Nessun vero suono di vinili sfogliati nella libreria: fruscio ricavato da un mazzo di carte. Audio mai ascoltato da Claude."
     }
   ],
-  "basis": "5a13069a0e0e4859"
+  "basis": "c0a9636ba01e033f"
 }
