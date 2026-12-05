@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05.1217",
-  "generated": "2026-12-05T12:17:22",
+  "version": "2026-12-05.1557",
+  "generated": "2026-12-05T15:57:22",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3388,5 +3388,5 @@
       "limits": "Fluidita' dell'animazione giudicata solo su fotogrammi, non a occhio sulla finestra; dischi che YouTube non da' in streaming vengono saltati; nessun installer, gira dal repo."
     }
   ],
-  "basis": "e388e03c4bda2018"
+  "basis": "826cd11ccaaa365f"
 }
