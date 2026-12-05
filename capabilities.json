@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05.2226",
-  "generated": "2026-12-05T22:26:48",
+  "version": "2026-12-05.2307",
+  "generated": "2026-12-05T23:07:32",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3157,6 +3157,22 @@
       "limits": "Mai caricata in Kiwi ne' provata end-to-end; selettori della pagina Yandex mai visti; i player costruiti solo da JavaScript non si vedono; provati solo i parser (MUBI vera, casi sintetici)."
     },
     {
+      "id": "x_mubisco_native",
+      "cluster": "APP",
+      "name": "App Android nativa: stesso compagno di streaming ma senza WebView/CORS",
+      "status": "probabile",
+      "desc": "Stessa idea dell'estensione MUBI->Streaming impacchettata come app Android propria: WebView per sfogliare il catalogo senza login, ricerca Yandex e classificazione delle pagine fatte con richieste HTTP native (non dalla WebView, per evitare i blocchi CORS), apertura dei risultati in un browser scelto (Kiwi).",
+      "evidence": "mubisco",
+      "in": [
+        "pagina_web"
+      ],
+      "out": [
+        "pagina_web",
+        "ui"
+      ],
+      "limits": "Build riuscita ma mai installata ne' provata sul telefono; la gestione della verifica captcha di Yandex non e' mai stata vista su un caso reale; player costruiti solo da JavaScript non si vedono nell'HTML scaricato."
+    },
+    {
       "id": "x_client_android_backend_sostituibile",
       "cluster": "APP",
       "name": "App Android nativa modulare con backend intermedio sostituibile e player Media3",
@@ -3443,5 +3459,5 @@
       "limits": "Render lento (~1 fotogramma/s). Nessun vero suono di vinili sfogliati nella libreria: fruscio ricavato da un mazzo di carte. Audio mai ascoltato da Claude."
     }
   ],
-  "basis": "21051bc83aae1ca4"
+  "basis": "fc9d5fe95fa42fd1"
 }
