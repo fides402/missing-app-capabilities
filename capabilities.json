@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05.0157",
-  "generated": "2026-12-05T01:57:27",
+  "version": "2026-12-05.1217",
+  "generated": "2026-12-05T12:17:22",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3367,7 +3367,26 @@
         "halfway-followers"
       ],
       "limits": "Trova solo chi ha le parole chiave nel nome; non scorre tutta la lista. 'Vende' e' dedotto da bio e link, non dai negozi. Usa l'account vero dell'utente: va fatto lento (circa 700 pagine in 2 ore senza blocchi in una prova). Le views compaiono solo in una scheda visibile."
+    },
+    {
+      "id": "x_cassa_vinili_streaming",
+      "cluster": "APP",
+      "name": "Sfogliare un catalogo di dischi come una cassa di vinili 3D, ascolto in streaming e WAV solo su richiesta",
+      "status": "dimostrata",
+      "desc": "App PC: il catalogo di Samplette (filtri per genere, stile, paese, tonalita', BPM, anno, views, con modi includi/tutti/escludi) diventa una fila di dischi 3D con la costa leggibile; il disco scelto esce dalla cassa con l'animazione di un reel misurato fotogramma per fotogramma. L'audio parte in streaming (indirizzi preparati in anticipo per i dischi vicini, circa mezzo secondo); il WAV 16 bit 44.1 kHz viene scritto solo quando si preme Scarica.",
+      "in": [
+        "testo"
+      ],
+      "out": [
+        "ui",
+        "audio",
+        "file"
+      ],
+      "evidence": [
+        "rovista"
+      ],
+      "limits": "Fluidita' dell'animazione giudicata solo su fotogrammi, non a occhio sulla finestra; dischi che YouTube non da' in streaming vengono saltati; nessun installer, gira dal repo."
     }
   ],
-  "basis": "9dbbd7aa7320a104"
+  "basis": "e388e03c4bda2018"
 }
