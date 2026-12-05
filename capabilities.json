@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05.2307",
-  "generated": "2026-12-05T23:07:32",
+  "version": "2026-12-05.2327",
+  "generated": "2026-12-05T23:27:43",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3457,7 +3457,27 @@
         "bml-kits-page"
       ],
       "limits": "Render lento (~1 fotogramma/s). Nessun vero suono di vinili sfogliati nella libreria: fruscio ricavato da un mazzo di carte. Audio mai ascoltato da Claude."
+    },
+    {
+      "id": "x_home_youtube_filtrata_per_voglia",
+      "cluster": "APP",
+      "status": "probabile",
+      "name": "Home di YouTube filtrata secondo la voglia del momento",
+      "desc": "Estensione Chrome: scrivi cosa hai voglia di vedere (chillare, musica rilassante, imparare leggero...) e ChatGPT, con la sessione di Chrome dell'utente, vota i video della home; restano i piu' adatti, riordinati e col motivo, piu' 3 ricerche YouTube suggerite. I video caricati scorrendo vengono giudicati a lotti.",
+      "in": [
+        "testo",
+        "pagina_web"
+      ],
+      "out": [
+        "ui",
+        "testo"
+      ],
+      "evidence": [
+        "voglia",
+        "ytchat"
+      ],
+      "limits": "Lettura della home e risposte di ChatGPT provate su Chrome vero, filtro provato con ChatGPT simulato; l'estensione intera non e' mai stata caricata. Dipende dalla struttura della pagina di YouTube e dall'API non ufficiale di chatgpt.com (fragile, contro i termini di servizio)."
     }
   ],
-  "basis": "fc9d5fe95fa42fd1"
+  "basis": "666f63728a2d105a"
 }
