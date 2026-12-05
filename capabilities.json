@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05.2327",
-  "generated": "2026-12-05T23:27:43",
+  "version": "2026-12-05.2336",
+  "generated": "2026-12-05T23:36:53",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3463,7 +3463,7 @@
       "cluster": "APP",
       "status": "probabile",
       "name": "Home di YouTube filtrata secondo la voglia del momento",
-      "desc": "Estensione Chrome: scrivi cosa hai voglia di vedere (chillare, musica rilassante, imparare leggero...) e ChatGPT, con la sessione di Chrome dell'utente, vota i video della home; restano i piu' adatti, riordinati e col motivo, piu' 3 ricerche YouTube suggerite. I video caricati scorrendo vengono giudicati a lotti.",
+      "desc": "Estensione Chrome: scrivi cosa hai voglia di vedere (chillare, musica rilassante, imparare leggero...) e ChatGPT, con la sessione di Chrome dell'utente, vota i video della home; restano i piu' adatti, riordinati e col motivo, piu' 3 ricerche YouTube suggerite. Il pulsante 'Trova altri' fa caricare a YouTube nuovi video della home senza scorrere e li giudica a lotti finche' ne trova altri adatti.",
       "in": [
         "testo",
         "pagina_web"
@@ -3479,5 +3479,5 @@
       "limits": "Lettura della home e risposte di ChatGPT provate su Chrome vero, filtro provato con ChatGPT simulato; l'estensione intera non e' mai stata caricata. Dipende dalla struttura della pagina di YouTube e dall'API non ufficiale di chatgpt.com (fragile, contro i termini di servizio)."
     }
   ],
-  "basis": "666f63728a2d105a"
+  "basis": "7c4816ea9ad5420e"
 }
