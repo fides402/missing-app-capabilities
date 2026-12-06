@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-06.0130",
-  "generated": "2026-12-06T01:30:16",
+  "version": "2026-12-06.0325",
+  "generated": "2026-12-06T03:25:51",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3496,7 +3496,25 @@
         "beatrules"
       ],
       "limits": "Regole da un solo beat di 18 battute; la regola di anticipo e' riprodotta su 3 sample, la scelta fine delle posizioni dal sample non e' validata; downbeat ambiguo da confermare a orecchio; nessun risultato ascoltato."
+    },
+    {
+      "id": "x_monitor_negozio_eventi_da_contatori",
+      "cluster": "APP",
+      "status": "ipotizzata",
+      "name": "Statistiche del proprio negozio online in tempo reale: eventi e notifiche ricavati dai contatori della dashboard",
+      "desc": "App Android che usa le API interne della dashboard di un negozio di beat e sample (tRPC ricavato dal front-end, sessione dell'utente): un servizio in primo piano confronta ogni minuto i contatori per prodotto, paese e fonte e ne ricava eventi con l'ora (carrello, vendita con netto e metodo, visita, ascolto), notifica carrelli e vendite, mostra una dashboard fedele all'originale con imbuto e quarti d'ora, e passa le statistiche a ChatGPT (sessione dell'utente) per consigli di vendita.",
+      "evidence": "soundpage-analytics",
+      "in": [
+        "pagina_web",
+        "dati"
+      ],
+      "out": [
+        "ui",
+        "dati",
+        "testo"
+      ],
+      "limits": "Il servizio non pubblica eventi singoli: l'ora e' l'intervallo fra due controlli, paese e fonte del carrello sono coincidenze temporali; API interne non ufficiali; mai provata sul telefono con la sessione vera."
     }
   ],
-  "basis": "1fe45af3fc6ee18c"
+  "basis": "0b910a01436e1092"
 }
