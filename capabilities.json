@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-05.2336",
-  "generated": "2026-12-05T23:36:53",
+  "version": "2026-12-06.0130",
+  "generated": "2026-12-06T01:30:16",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3477,7 +3477,26 @@
         "ytchat"
       ],
       "limits": "Lettura della home e risposte di ChatGPT provate su Chrome vero, filtro provato con ChatGPT simulato; l'estensione intera non e' mai stata caricata. Dipende dalla struttura della pagina di YouTube e dall'API non ufficiale di chatgpt.com (fragile, contro i termini di servizio)."
+    },
+    {
+      "id": "x_drum_grammar_from_reference_beat",
+      "cluster": "AUDIO",
+      "status": "probabile",
+      "name": "Batteria per un sample con le regole misurate da un beat di riferimento",
+      "desc": "Un beat di riferimento viene separato (sample/batteria, poi batteria per elementi), la batteria trascritta sulla griglia propria del batterista e la sua relazione col sample misurata colpo per colpo; ne esce una grammatica (battute tipo, varianti, forma, 808, feel) e un generatore che, dato un sample nuovo e one-shot scelti a monte, costruisce la batteria e la mette davanti agli eventi del sample come nel riferimento. Uscite: mix, stem per elemento, MIDI con 808 intonato, griglia del pattern.",
+      "in": [
+        "audio"
+      ],
+      "out": [
+        "audio",
+        "midi",
+        "dati"
+      ],
+      "evidence": [
+        "beatrules"
+      ],
+      "limits": "Regole da un solo beat di 18 battute; la regola di anticipo e' riprodotta su 3 sample, la scelta fine delle posizioni dal sample non e' validata; downbeat ambiguo da confermare a orecchio; nessun risultato ascoltato."
     }
   ],
-  "basis": "7c4816ea9ad5420e"
+  "basis": "1fe45af3fc6ee18c"
 }
