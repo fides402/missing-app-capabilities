@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-06.0325",
-  "generated": "2026-12-06T03:25:51",
+  "version": "2026-12-08.1407",
+  "generated": "2026-12-08T14:07:54",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3514,7 +3514,24 @@
         "testo"
       ],
       "limits": "Il servizio non pubblica eventi singoli: l'ora e' l'intervallo fra due controlli, paese e fonte del carrello sono coincidenze temporali; API interne non ufficiali; mai provata sul telefono con la sessione vera."
+    },
+    {
+      "id": "x_lettore_fumetti_regia_visiva",
+      "cluster": "APP",
+      "status": "ipotizzata",
+      "name": "Lettore di fumetti vignetta per vignetta con zoom deciso da un modello visivo",
+      "desc": "App Android: rilevamento locale delle vignette, poi un modello visivo indica ordine di lettura, balloon e grandezza del testo; le inquadrature si calcolano sullo schermo reale perché il testo resti leggibile.",
+      "in": [
+        "file"
+      ],
+      "out": [
+        "ui"
+      ],
+      "evidence": [
+        "panelcam"
+      ],
+      "limits": "Parte con il modello visivo provata solo con risposte simulate; precisione dei riquadri ignota."
     }
   ],
-  "basis": "0b910a01436e1092"
+  "basis": "01c8aaf75b047228"
 }
