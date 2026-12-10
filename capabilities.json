@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08.1407",
-  "generated": "2026-12-08T14:07:54",
+  "version": "2026-12-10.1035",
+  "generated": "2026-12-10T10:35:49",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3531,7 +3531,28 @@
         "panelcam"
       ],
       "limits": "Parte con il modello visivo provata solo con risposte simulate; precisione dei riquadri ignota."
+    },
+    {
+      "id": "x_plugin_vst3_oneshot_da_drumloop",
+      "cluster": "AUDIO",
+      "status": "probabile",
+      "name": "Plugin VST3 che estrae i one-shot di batteria da un drumloop trascinato",
+      "desc": "Plugin per DAW (JUCE + interfaccia WebView) che separa il loop con DrumSep locale ad alta qualita' (finestra morbida, sovrapposizione alta) e ritaglia i colpi veri per strumento, ordinati per pulizia e senza doppioni, da riportare nella DAW.",
+      "in": [
+        "audio",
+        "file"
+      ],
+      "out": [
+        "audio",
+        "file",
+        "ui"
+      ],
+      "evidence": [
+        "shottify",
+        "drumsnatch"
+      ],
+      "limits": "Provato su un solo loop e solo sul plugin autonomo; nessun colpo ascoltato, trascinamento verso la DAW non provato; separazione lenta su CPU (circa 3 minuti per 11 secondi)."
     }
   ],
-  "basis": "01c8aaf75b047228"
+  "basis": "f637cdb5bced61e6"
 }
