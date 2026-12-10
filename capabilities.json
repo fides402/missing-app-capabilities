@@ -1,6 +1,6 @@
 {
   "version": "2026-12-10.2333",
-  "generated": "2026-12-10T23:33:12",
+  "generated": "2026-12-10T23:33:34",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3576,8 +3576,8 @@
       "id": "a_link_playlist_youtube",
       "cluster": "APP",
       "status": "dimostrata",
-      "name": "Reel video automatico di un plugin che suona un sample con chop da note MIDI",
-      "desc": "Da un sample audio costruisce un progetto in una DAW con il plugin gia' caricato, suona note MIDI che creano i chop, filma la finestra del plugin e registra l'uscita audio, poi rifinisce il video in verticale con loudness misurato e senza limiter.",
+      "name": "Elenco di URL YouTube -> link playlist senza account",
+      "desc": "Da un elenco di URL YouTube in qualsiasi forma (watch, youtu.be, Shorts, live, embed, ID nudi) estrae gli ID, toglie i duplicati, li riordina e produce un link watch_videos che YouTube apre come playlist, senza account.",
       "in": [
         "testo"
       ],
@@ -3587,8 +3587,7 @@
       "evidence": [
         "flyn-playlist"
       ],
-      "limits": "Usa l'endpoint non documentato watch_videos (max 50 video); non legge playlist esistenti ne' controlla la disponibilita' dei video; link aperto dal telefono mai provato nel player.",
-      "label": "Elenco di URL YouTube -> link playlist senza account"
+      "limits": "Usa l'endpoint non documentato watch_videos (max 50 video); non legge playlist esistenti ne' controlla la disponibilita' dei video; link aperto dal telefono mai provato nel player."
     }
   ],
   "basis": "0d20a3aa86cb2aee"
