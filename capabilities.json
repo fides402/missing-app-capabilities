@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-10.1700",
-  "generated": "2026-12-10T17:00:22",
+  "version": "2026-12-10.2333",
+  "generated": "2026-12-10T23:33:12",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3571,7 +3571,25 @@
         "reel-serato-auto"
       ],
       "limits": "Provato su un solo sample; audio mai ascoltato; serve il PC acceso senza altri suoni in riproduzione; invio al telefono non provato."
+    },
+    {
+      "id": "a_link_playlist_youtube",
+      "cluster": "APP",
+      "status": "dimostrata",
+      "name": "Reel video automatico di un plugin che suona un sample con chop da note MIDI",
+      "desc": "Da un sample audio costruisce un progetto in una DAW con il plugin gia' caricato, suona note MIDI che creano i chop, filma la finestra del plugin e registra l'uscita audio, poi rifinisce il video in verticale con loudness misurato e senza limiter.",
+      "in": [
+        "testo"
+      ],
+      "out": [
+        "testo"
+      ],
+      "evidence": [
+        "flyn-playlist"
+      ],
+      "limits": "Usa l'endpoint non documentato watch_videos (max 50 video); non legge playlist esistenti ne' controlla la disponibilita' dei video; link aperto dal telefono mai provato nel player.",
+      "label": "Elenco di URL YouTube -> link playlist senza account"
     }
   ],
-  "basis": "e62f4093c692196c"
+  "basis": "0d20a3aa86cb2aee"
 }
