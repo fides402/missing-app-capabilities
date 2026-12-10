@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-10.1035",
-  "generated": "2026-12-10T10:35:49",
+  "version": "2026-12-10.1700",
+  "generated": "2026-12-10T17:00:22",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3552,7 +3552,26 @@
         "drumsnatch"
       ],
       "limits": "Provato su un solo loop e solo sul plugin autonomo; nessun colpo ascoltato, trascinamento verso la DAW non provato; separazione lenta su CPU (circa 3 minuti per 11 secondi)."
+    },
+    {
+      "id": "x_reel_serato_sample_automatico",
+      "cluster": "AUDIO",
+      "status": "probabile",
+      "name": "Reel video automatico di un plugin che suona un sample con chop da note MIDI",
+      "desc": "Da un sample audio costruisce un progetto in una DAW con il plugin gia' caricato, suona note MIDI che creano i chop, filma la finestra del plugin e registra l'uscita audio, poi rifinisce il video in verticale con loudness misurato e senza limiter.",
+      "in": [
+        "audio",
+        "file"
+      ],
+      "out": [
+        "file",
+        "audio"
+      ],
+      "evidence": [
+        "reel-serato-auto"
+      ],
+      "limits": "Provato su un solo sample; audio mai ascoltato; serve il PC acceso senza altri suoni in riproduzione; invio al telefono non provato."
     }
   ],
-  "basis": "f637cdb5bced61e6"
+  "basis": "e62f4093c692196c"
 }
