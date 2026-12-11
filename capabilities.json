@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-10.2333",
-  "generated": "2026-12-10T23:33:34",
+  "version": "2026-12-11.1442",
+  "generated": "2026-12-11T14:42:37",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3588,7 +3588,45 @@
         "flyn-playlist"
       ],
       "limits": "Usa l'endpoint non documentato watch_videos (max 50 video); non legge playlist esistenti ne' controlla la disponibilita' dei video; link aperto dal telefono mai provato nel player."
+    },
+    {
+      "id": "x_ricostruzione_suono_piano_da_registrazione",
+      "cluster": "AUDIO",
+      "status": "probabile",
+      "name": "Ricrea il suono di un piano di una registrazione con un piano virtuale piu' riverbero e patina stimati",
+      "desc": "Da un brano (link video) isola le note del piano, prova centinaia di preset di un piano virtuale in modo automatico, sceglie quello che spiega meglio la registrazione e stima per ottimizzazione riverbero (bande, predelay) e patina (EQ, saturazione, rumore) con una distanza misurata sullo spettrogramma.",
+      "in": [
+        "audio",
+        "file"
+      ],
+      "out": [
+        "audio",
+        "dati"
+      ],
+      "evidence": [
+        "pianoteq-match"
+      ],
+      "limits": "Distanza finale ~8 dB sullo spettrogramma: vicino ma non identico; mai ascoltato dal vivo; un primo fit senza vincoli suonava metallico (bande a decadimento estremo), corretto con un riverbero liscio; l'attacco del piano resta il punto piu' lontano."
+    },
+    {
+      "id": "x_plugin_vst3_effetto_juce_ui_da_manifesto",
+      "cluster": "APP",
+      "status": "probabile",
+      "name": "Plugin VST3 effetto con interfaccia disegnata da un manifesto",
+      "desc": "Costruisce un effetto VST3 (convoluzione con risposte all'impulso generate da Python, rumore, saturazione) con fader ad arco, palette e font presi da un poster di riferimento, installato nella cartella dei VST3 e provato in un host headless.",
+      "in": [
+        "file",
+        "ui"
+      ],
+      "out": [
+        "file",
+        "ui"
+      ],
+      "evidence": [
+        "ennio-piano-tone"
+      ],
+      "limits": "Mai ascoltato ne' provato in Ableton; il piano non e' incluso (serve un piano esterno davanti)."
     }
   ],
-  "basis": "0d20a3aa86cb2aee"
+  "basis": "e8206a21b2e67cb1"
 }
