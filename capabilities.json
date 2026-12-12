@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-12.2138",
-  "generated": "2026-12-12T21:38:55",
+  "version": "2026-12-12.2154",
+  "generated": "2026-12-12T21:54:30",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3635,17 +3635,19 @@
       "desc": "Da un brano o strumentale estrae il loop principale, lo analizza (stem e MIDI da separazione, basso, tonalita', nota fissa, densita'), cerca video YouTube per ogni aspetto, ne legge i sottotitoli con agenti in parallelo, scarta ridondanze e consegna un corso a moduli con esercizi e lacune dichiarate.",
       "in": [
         "audio",
-        "pagina_web"
+        "pagina_web",
+        "file"
       ],
       "out": [
         "testo",
         "file"
       ],
       "evidence": [
-        "acr-loop-corso"
+        "acr-loop-corso",
+        "brano-corso (secondo brano, partendo da un reel video)"
       ],
-      "limits": "Provato su un solo brano; i voti dei video vengono dalla lettura dei sottotitoli, non dalla visione; la scelta automatica del loop va verificata a orecchio; nessun video e' garantito trasformativo."
+      "limits": "Provato su due brani; i voti dei video vengono dalla lettura dei sottotitoli, non dalla visione; la scelta automatica del loop e il modo/accordi vanno verificati a orecchio; se il brano e' un reel con giradischi il loop e' solo una sezione; nessun video e' garantito trasformativo."
     }
   ],
-  "basis": "a49df98a7f1a1139"
+  "basis": "62824d8a5d98e6f1"
 }
