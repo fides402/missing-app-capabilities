@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-12.2051",
-  "generated": "2026-12-12T20:51:43",
+  "version": "2026-12-12.2138",
+  "generated": "2026-12-12T21:38:55",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3626,7 +3626,26 @@
         "ennio-piano-tone"
       ],
       "limits": "Mai ascoltato ne' provato in Ableton; il piano non e' incluso (serve un piano esterno davanti)."
+    },
+    {
+      "id": "x_corso_da_brano",
+      "cluster": "METODO",
+      "status": "probabile",
+      "name": "Corso di composizione ricavato da un brano",
+      "desc": "Da un brano o strumentale estrae il loop principale, lo analizza (stem e MIDI da separazione, basso, tonalita', nota fissa, densita'), cerca video YouTube per ogni aspetto, ne legge i sottotitoli con agenti in parallelo, scarta ridondanze e consegna un corso a moduli con esercizi e lacune dichiarate.",
+      "in": [
+        "audio",
+        "pagina_web"
+      ],
+      "out": [
+        "testo",
+        "file"
+      ],
+      "evidence": [
+        "acr-loop-corso"
+      ],
+      "limits": "Provato su un solo brano; i voti dei video vengono dalla lettura dei sottotitoli, non dalla visione; la scelta automatica del loop va verificata a orecchio; nessun video e' garantito trasformativo."
     }
   ],
-  "basis": "30e167c93557ed71"
+  "basis": "a49df98a7f1a1139"
 }
