@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-11.2135",
-  "generated": "2026-12-11T21:35:52",
+  "version": "2026-12-12.1555",
+  "generated": "2026-12-12T15:55:25",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3628,5 +3628,5 @@
       "limits": "Mai ascoltato ne' provato in Ableton; il piano non e' incluso (serve un piano esterno davanti)."
     }
   ],
-  "basis": "9ba00c01f36b5662"
+  "basis": "c54792b4ece0c019"
 }
