@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-12.2154",
-  "generated": "2026-12-12T21:54:30",
+  "version": "2026-12-13.0913",
+  "generated": "2026-12-13T09:13:42",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3649,5 +3649,5 @@
       "limits": "Provato su due brani; i voti dei video vengono dalla lettura dei sottotitoli, non dalla visione; la scelta automatica del loop e il modo/accordi vanno verificati a orecchio; se il brano e' un reel con giradischi il loop e' solo una sezione; nessun video e' garantito trasformativo."
     }
   ],
-  "basis": "62824d8a5d98e6f1"
+  "basis": "142698490b26cccc"
 }
