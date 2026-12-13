@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-13.1002",
-  "generated": "2026-12-13T10:02:45",
+  "version": "2026-12-13.1132",
+  "generated": "2026-12-13T11:32:27",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3663,7 +3663,24 @@
         "midi"
       ],
       "limits": "Mai ascoltato: validato solo con una misura indiretta sulle classi di altezza. Le velocity sono quasi costanti (inutili), i nomi degli accordi ricavati dal MIDI sono instabili, la traccia di batteria inventa colpi su audio senza percussioni, sugli archi trova poche note e le assegna al piano. Alla prima esecuzione scarica i pesi da internet; lento su CPU."
+    },
+    {
+      "id": "x_scuola_piano_midi_dal_vivo",
+      "cluster": "MUSICA",
+      "name": "Scuola di piano con valutazione dal vivo della tastiera MIDI e del pedale",
+      "status": "probabile",
+      "desc": "Legge una tastiera MIDI e un pedale in tempo reale, trasforma ogni prova in note, tempi, forza del tocco e linea del pedale, la valuta con regole misurate (note giuste, ritmo, accordi, cambio del pedale, abbellimenti, pause, dinamica) e la mostra a un assistente Claude, via MCP, che commenta e risponde alle domande in una chat.",
+      "evidence": "calvi-scuola (collaudata con MIDI simulato; tastiera e pedale veri non ancora provati)",
+      "in": [
+        "midi",
+        "testo"
+      ],
+      "out": [
+        "ui",
+        "testo"
+      ],
+      "limits": "Giudica solo i dati MIDI, non il suono ne' la bellezza. Il suono esce da Pianoteq standalone, senza gli effetti della catena Ableton. Per l'assistente automatico serve la CLI di Claude con login valido, oppure una sessione aperta."
     }
   ],
-  "basis": "032d22f3f44377e8"
+  "basis": "f6f77eeb0bf6de73"
 }
