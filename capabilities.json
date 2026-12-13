@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-13.0913",
-  "generated": "2026-12-13T09:13:42",
+  "version": "2026-12-13.1002",
+  "generated": "2026-12-13T10:02:45",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3644,10 +3644,26 @@
       ],
       "evidence": [
         "acr-loop-corso",
-        "brano-corso (secondo brano, partendo da un reel video)"
+        "brano-corso (secondo brano, partendo da un reel video)",
+        "portofino-corso (terzo brano: corso di pianoforte da uno stem di piano, con armonia, esecuzione e abbellimenti)"
       ],
-      "limits": "Provato su due brani; i voti dei video vengono dalla lettura dei sottotitoli, non dalla visione; la scelta automatica del loop e il modo/accordi vanno verificati a orecchio; se il brano e' un reel con giradischi il loop e' solo una sezione; nessun video e' garantito trasformativo."
+      "limits": "Provato su due brani; i voti dei video vengono dalla lettura dei sottotitoli, non dalla visione; la scelta automatica del loop e il modo/accordi vanno verificati a orecchio; se il brano e' un reel con giradischi il loop e' solo una sezione; nessun video e' garantito trasformativo. Con uno stem lungo al posto di un loop la fase del loop si salta e le misure vengono da un MIDI trascritto (velocity e nomi degli accordi non affidabili); le lacune (silenzio, rubato, pedale con basso tenuto) restano coperte solo da esercizi."
+    },
+    {
+      "id": "a_audio_to_midi_multistrumento",
+      "cluster": "AUDIO",
+      "name": "Audio in MIDI multi-strumento in locale, anche senza GPU",
+      "status": "probabile",
+      "desc": "Trascrive una registrazione (mix o stem di piano) in MIDI con una traccia per strumento e una di batteria, con un modello piccolo (28 milioni di parametri) che gira su CPU: 485 note da 167 s di piano in circa 13 minuti. Sul piano risulta piu' vicino all'audio di basic-pitch (somiglianza di classi di altezza 0,78 contro 0,61), sugli archi meno (0,65 contro 0,75-0,82).",
+      "evidence": "portofino-corso (stem di piano), prova su archi di un loop",
+      "in": [
+        "audio"
+      ],
+      "out": [
+        "midi"
+      ],
+      "limits": "Mai ascoltato: validato solo con una misura indiretta sulle classi di altezza. Le velocity sono quasi costanti (inutili), i nomi degli accordi ricavati dal MIDI sono instabili, la traccia di batteria inventa colpi su audio senza percussioni, sugli archi trova poche note e le assegna al piano. Alla prima esecuzione scarica i pesi da internet; lento su CPU."
     }
   ],
-  "basis": "142698490b26cccc"
+  "basis": "032d22f3f44377e8"
 }
