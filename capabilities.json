@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-14.2011",
-  "generated": "2026-12-14T20:11:43",
+  "version": "2026-12-14.2251",
+  "generated": "2026-12-14T22:51:47",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3715,6 +3715,22 @@
       "limits": "Installata sul telefono; microfono, camera e modello mai provati dal vivo; le misure sono indicative."
     },
     {
+      "id": "x_poster_da_stile_di_reference",
+      "cluster": "METODO",
+      "name": "Generatore di poster nello stile di un'immagine di riferimento",
+      "status": "dimostrata",
+      "desc": "Studia i video tutorial dai fotogrammi, misura la reference sui pixel e ne fa uno script che ricompone il poster con testi e colori nuovi: lettere a contatto, legature, pelle di stampa e grana.",
+      "evidence": "jauti-corso, skill lockup-schiacciato (27 video guardati, replica confrontata con l'originale)",
+      "in": [
+        "testo",
+        "file"
+      ],
+      "out": [
+        "file"
+      ],
+      "limits": "Uno stile e un formato soli; carattere sostitutivo; qualità giudicata solo a occhio dall'assistente, non ancora dall'utente."
+    },
+    {
       "id": "x_corso_da_reference_grafica",
       "cluster": "METODO",
       "name": "Corso di grafica ricavato da un'immagine di riferimento",
@@ -3765,5 +3781,5 @@
       "limits": "Campione molto piccolo (pochi ordini); le proposte non sono ancora state provate."
     }
   ],
-  "basis": "32fa9f3c85075118"
+  "basis": "086201412a508ef6"
 }
