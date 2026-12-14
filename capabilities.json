@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-13.1132",
-  "generated": "2026-12-13T11:32:27",
+  "version": "2026-12-14.1446",
+  "generated": "2026-12-14T14:46:26",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3680,7 +3680,40 @@
         "testo"
       ],
       "limits": "Giudica solo i dati MIDI, non il suono ne' la bellezza. Il suono esce da Pianoteq standalone, senza gli effetti della catena Ableton. Per l'assistente automatico serve la CLI di Claude con login valido, oppure una sessione aperta."
+    },
+    {
+      "id": "x_corso_da_programma",
+      "cluster": "METODO",
+      "status": "probabile",
+      "name": "Percorso di video gratuiti dal programma pubblico di un corso",
+      "desc": "Dalla pagina pubblica di un corso ricava il programma, legge con agenti in parallelo i sottotitoli dei video gratuiti dell'autore, risale a concetti e metodo, cerca altri video per i temi scoperti e consegna un percorso a moduli con link, esercizi e lacune dichiarate.",
+      "in": [
+        "pagina_web"
+      ],
+      "out": [
+        "testo",
+        "file"
+      ],
+      "evidence": "un percorso su YouTube per aziende: 16 moduli, 86 video, da 106 video dell'autore piu' fonti esterne",
+      "limits": "Fatto una volta; non riproduce i materiali del corso a pagamento; i video esterni sono letti solo a campioni e nessuno e' stato guardato; i download di sottotitoli possono essere bloccati per frequenza."
+    },
+    {
+      "id": "x_allenamento_voce_livelli",
+      "cluster": "APP",
+      "status": "ipotizzata",
+      "name": "App di allenamento della voce e dell'oratoria a livelli",
+      "desc": "Sessioni brevi di esercizi di voce e oratoria, livelli che si sbloccano per esercizi fatti, misura locale indicativa di pause e intonazione, esercizi generati da un modello facoltativo.",
+      "in": [
+        "voce",
+        "ui"
+      ],
+      "out": [
+        "ui",
+        "dati"
+      ],
+      "evidence": "timbro",
+      "limits": "Installata sul telefono; microfono, camera e modello mai provati dal vivo; le misure sono indicative."
     }
   ],
-  "basis": "f6f77eeb0bf6de73"
+  "basis": "ffcc0be9c6e8763f"
 }
