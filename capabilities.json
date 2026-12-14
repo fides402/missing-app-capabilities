@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-14.1446",
-  "generated": "2026-12-14T14:46:26",
+  "version": "2026-12-14.2011",
+  "generated": "2026-12-14T20:11:43",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3713,7 +3713,57 @@
       ],
       "evidence": "timbro",
       "limits": "Installata sul telefono; microfono, camera e modello mai provati dal vivo; le misure sono indicative."
+    },
+    {
+      "id": "x_corso_da_reference_grafica",
+      "cluster": "METODO",
+      "name": "Corso di grafica ricavato da un'immagine di riferimento",
+      "status": "probabile",
+      "desc": "Da un poster di riferimento misura colori e gerarchia, lo scompone in aspetti (composizione, tipografia, colore, stampa), cerca video per ognuno, li sceglie dopo aver letto i transcript e consegna moduli con esercizi e lacune dichiarate.",
+      "evidence": "jauti-corso (circa 130 transcript letti, 9 moduli)",
+      "in": [
+        "file"
+      ],
+      "out": [
+        "file",
+        "testo"
+      ],
+      "limits": "I video non sono stati guardati, solo letti i transcript automatici; diversi tratti dello stile non sono insegnati da nessun video; corso non ancora seguito da nessuno."
+    },
+    {
+      "id": "x_format_social_da_creator_fuori_nicchia",
+      "cluster": "METODO",
+      "name": "Format per video brevi studiati da creator fuori dalla propria nicchia",
+      "status": "probabile",
+      "desc": "Analizza i format di profili di altri settori e video scelti dopo lettura dei transcript, poi progetta idee di post su due livelli, strategia e tattica, anche partendo da un post di riferimento.",
+      "evidence": "ig-format-course, skill ig-format-lab",
+      "in": [
+        "testo",
+        "pagina_web"
+      ],
+      "out": [
+        "testo",
+        "file"
+      ],
+      "limits": "L'efficacia delle idee prodotte non e' misurata su post pubblicati."
+    },
+    {
+      "id": "x_analisi_catalogo_dati_vendita",
+      "cluster": "METODO",
+      "name": "Analisi di un catalogo digitale dai dati veri di vendita",
+      "status": "probabile",
+      "desc": "Incrocia ordini e visite di un negozio di prodotti digitali con principi di prezzo e psicologia dell'acquisto e propone un catalogo a scalini.",
+      "evidence": "analisi di conversione di un catalogo di sample pack (quattro settimane di ordini, sette libri)",
+      "in": [
+        "dati",
+        "testo"
+      ],
+      "out": [
+        "file",
+        "testo"
+      ],
+      "limits": "Campione molto piccolo (pochi ordini); le proposte non sono ancora state provate."
     }
   ],
-  "basis": "ffcc0be9c6e8763f"
+  "basis": "32fa9f3c85075118"
 }
