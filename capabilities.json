@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-15.2043",
-  "generated": "2026-12-15T20:43:29",
+  "version": "2026-12-15.2048",
+  "generated": "2026-12-15T20:48:22",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3813,5 +3813,5 @@
       "limits": "Campione molto piccolo (pochi ordini); le proposte non sono ancora state provate."
     }
   ],
-  "basis": "0480cb85168271d1"
+  "basis": "93207608344192c3"
 }
