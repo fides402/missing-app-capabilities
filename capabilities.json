@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-15.0121",
-  "generated": "2026-12-15T01:21:07",
+  "version": "2026-12-15.2043",
+  "generated": "2026-12-15T20:43:23",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3747,6 +3747,22 @@
       "limits": "Uno stile e un formato soli; carattere sostitutivo; qualità giudicata solo a occhio dall'assistente, non ancora dall'utente."
     },
     {
+      "id": "x_corso_da_programma_online",
+      "cluster": "METODO",
+      "name": "Corso ordinato a moduli dal programma di un corso online, con video pubblici scelti dopo lettura",
+      "status": "probabile",
+      "desc": "Parte dal programma di un corso a pagamento (solo la pagina pubblica), legge i video pubblici dello stesso autore tramite transcript, aggiunge fonti esterne a campione e consegna moduli con link, esercizi e lacune dichiarate (cio' che il corso insegna e i video non coprono).",
+      "evidence": "kallaway-youtube-corso (106 video letti, 86 link in 16 moduli)",
+      "in": [
+        "testo"
+      ],
+      "out": [
+        "file",
+        "testo"
+      ],
+      "limits": "Non ha accesso ai contenuti a pagamento: copre solo cio' che e' pubblico; i voti ai video vengono dai sottotitoli e non dalla visione; le fonti esterne sono lette a campione."
+    },
+    {
       "id": "x_corso_da_reference_grafica",
       "cluster": "METODO",
       "name": "Corso di grafica ricavato da un'immagine di riferimento",
@@ -3797,5 +3813,5 @@
       "limits": "Campione molto piccolo (pochi ordini); le proposte non sono ancora state provate."
     }
   ],
-  "basis": "086201412a508ef6"
+  "basis": "0480cb85168271d1"
 }
