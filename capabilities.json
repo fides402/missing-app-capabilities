@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-14.2251",
-  "generated": "2026-12-14T22:51:47",
+  "version": "2026-12-15.0121",
+  "generated": "2026-12-15T01:21:07",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3713,6 +3713,22 @@
       ],
       "evidence": "timbro",
       "limits": "Installata sul telefono; microfono, camera e modello mai provati dal vivo; le misure sono indicative."
+    },
+    {
+      "id": "x_poster_da_copertina",
+      "cluster": "METODO",
+      "name": "Versione poster tipografica di una copertina",
+      "status": "dimostrata",
+      "desc": "Da una copertina e dal nome del prodotto crea un poster di sola tipografia: colori campionati dalla copertina, idea dal significato del nome, carattere con licenza controllata e impianto ogni volta diverso.",
+      "evidence": "skill bml-cover-poster, provata su due copertine",
+      "in": [
+        "file",
+        "testo"
+      ],
+      "out": [
+        "file"
+      ],
+      "limits": "Formato verticale singolo; qualità giudicata a occhio; diversi caratteri sul disco non hanno licenza verificata."
     },
     {
       "id": "x_poster_da_stile_di_reference",
