@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-16.1146",
-  "generated": "2026-12-16T11:46:24",
+  "version": "2026-12-16.1351",
+  "generated": "2026-12-16T13:51:06",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3849,7 +3849,22 @@
         "file"
       ],
       "limits": "Solo colore e stereo: non ricava riverbero, saturazione, rumore o oscillazioni d'intonazione; dipende anche dalle note suonate; mai ascoltato."
+    },
+    {
+      "id": "x_plugin_vst3_colore_adattivo",
+      "cluster": "AUDIO",
+      "status": "probabile",
+      "name": "Plugin VST3 che porta il colore di una registrazione d'epoca su quello che ci passa dentro",
+      "desc": "Effetto VST3 (JUCE): profili di colore per strumento ricavati da reference, ascolta qualche secondo il materiale e calcola da solo la correzione, protegge l'attacco, deriva di intonazione e rumore in loop con controlli misurati su plugin commerciali, preset di partenza e salvabili.",
+      "evidence": "colonna70, prototipi Python di match timbrico (caricato e misurato in un host headless)",
+      "in": [
+        "audio"
+      ],
+      "out": [
+        "audio"
+      ],
+      "limits": "Interfaccia provvisoria, non ancora installato in una DAW ne' ascoltato dentro il plugin; profili da poche reference per strumento."
     }
   ],
-  "basis": "5a7491301d41a727"
+  "basis": "6f01303968a487cf"
 }
