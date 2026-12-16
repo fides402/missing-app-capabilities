@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-16.1351",
-  "generated": "2026-12-16T13:51:06",
+  "version": "2026-12-16.1819",
+  "generated": "2026-12-16T18:19:23",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3855,16 +3855,49 @@
       "cluster": "AUDIO",
       "status": "probabile",
       "name": "Plugin VST3 che porta il colore di una registrazione d'epoca su quello che ci passa dentro",
-      "desc": "Effetto VST3 (JUCE): profili di colore per strumento ricavati da reference, ascolta qualche secondo il materiale e calcola da solo la correzione, protegge l'attacco, deriva di intonazione e rumore in loop con controlli misurati su plugin commerciali, preset di partenza e salvabili.",
-      "evidence": "colonna70, prototipi Python di match timbrico (caricato e misurato in un host headless)",
+      "desc": "Effetto VST3 (JUCE): profili di colore per strumento ricavati da reference, ascolta qualche secondo il materiale su richiesta e calcola da solo la correzione, protegge l'attacco, deriva di intonazione e rumore in loop, bypass allineato, preset salvabili, interfaccia ridimensionabile con guide al passaggio del mouse.",
+      "evidence": "colonna70 (VST3 installato, caricato in Ableton dall'utente, provato in host headless), prototipi Python di match timbrico",
       "in": [
         "audio"
       ],
       "out": [
         "audio"
       ],
-      "limits": "Interfaccia provvisoria, non ancora installato in una DAW ne' ascoltato dentro il plugin; profili da poche reference per strumento."
+      "limits": "Qualita' del suono mai verificata con un ascolto dichiarato; profili da poche reference, spesso brevi, per strumento."
+    },
+    {
+      "id": "x_plugin_vst3_cambio_scala_audio",
+      "cluster": "MUSICA",
+      "status": "probabile",
+      "name": "Plugin VST3 che cambia la scala di un loop di piano registrato",
+      "desc": "Trascrive un loop di piano pulito, riconosce la scala, propone una scala modale nuova e sposta nell'audio originale solo le note che cambiano; anteprima e trascinamento del WAV nella DAW.",
+      "evidence": "scalepiano",
+      "in": [
+        "audio"
+      ],
+      "out": [
+        "audio",
+        "midi"
+      ],
+      "limits": "Installato, mai ascoltato ne' provato in una DAW; pensato per piano solo pulito."
+    },
+    {
+      "id": "m_analisi_vendite_negozio_digitale",
+      "cluster": "METODO",
+      "status": "dimostrata",
+      "name": "Dai dati di vendita di un negozio digitale a proposte di catalogo e prezzi",
+      "desc": "Analisi del catalogo con i dati reali di vendita di poche settimane, incrociati con libri di prezzi e psicologia: diagnosi e proposte di catalogo a scalini.",
+      "evidence": "akabluesky-conversione",
+      "in": [
+        "dati",
+        "testo"
+      ],
+      "out": [
+        "testo",
+        "file"
+      ],
+      "limits": "Campione piccolo; effetto delle proposte non ancora misurato."
     }
   ],
-  "basis": "6f01303968a487cf"
+  "basis": "a1c2125efaaaee39"
 }
