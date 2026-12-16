@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-16.1819",
-  "generated": "2026-12-16T18:19:23",
+  "version": "2026-12-16.2158",
+  "generated": "2026-12-16T21:58:14",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3879,7 +3879,25 @@
         "audio",
         "midi"
       ],
-      "limits": "Installato, mai ascoltato ne' provato in una DAW; pensato per piano solo pulito."
+      "limits": "Installato e caricato in Ableton dall'utente, resa mai verificata a orecchio; pensato per piano solo pulito."
+    },
+    {
+      "id": "x_plugin_vst3_basso_segue_armonia",
+      "cluster": "MUSICA",
+      "status": "probabile",
+      "name": "Plugin VST3 che adatta un loop di basso agli accordi di un riferimento (audio o MIDI)",
+      "desc": "Legge le note di una linea di basso (pYIN), ricava gli accordi da un riferimento audio o MIDI, sceglie le nuove note sulla linea intera e sposta nell'audio originale solo quelle che cambiano (tre motori a scelta); accorda il basso sul riferimento e rende un WAV da trascinare nella DAW.",
+      "evidence": "scalepiano (SCALA BASS)",
+      "in": [
+        "audio",
+        "midi"
+      ],
+      "out": [
+        "audio",
+        "file",
+        "ui"
+      ],
+      "limits": "Provato solo con basso sintetico e nel programma standalone; mai ascoltato ne' aperto in Ableton; precisione su bassi veri non misurata."
     },
     {
       "id": "m_analisi_vendite_negozio_digitale",
@@ -3899,5 +3917,5 @@
       "limits": "Campione piccolo; effetto delle proposte non ancora misurato."
     }
   ],
-  "basis": "a1c2125efaaaee39"
+  "basis": "2b52c5e434c40966"
 }
