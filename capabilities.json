@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-15.2048",
-  "generated": "2026-12-15T20:48:22",
+  "version": "2026-12-16.1146",
+  "generated": "2026-12-16T11:46:24",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3811,7 +3811,45 @@
         "testo"
       ],
       "limits": "Campione molto piccolo (pochi ordini); le proposte non sono ancora state provate."
+    },
+    {
+      "id": "x_match_reference_strumenti_virtuali",
+      "cluster": "AUDIO",
+      "status": "probabile",
+      "name": "Rifare una parte di una registrazione con i propri strumenti virtuali",
+      "desc": "Separa lo strumento dalla reference, trascrive note, tempi e intonazione, li rende con uno strumento campionato dell'utente e avvicina il suono nota per nota con equalizzazione, larghezza stereo, saturazione solo se riduce l'errore e senza compressori.",
+      "evidence": [
+        "volto-di-donna"
+      ],
+      "in": [
+        "audio",
+        "file"
+      ],
+      "out": [
+        "audio",
+        "midi"
+      ],
+      "limits": "Provato su una sola frase di pochi secondi (due strumenti); la differenza spettrale scende ma nessuno l'ha ancora ascoltato. Lo strumento va caricato a mano la prima volta."
+    },
+    {
+      "id": "x_match_colore_tra_esecuzioni",
+      "cluster": "AUDIO",
+      "status": "probabile",
+      "name": "Portare colore e larghezza di un suono su un'esecuzione diversa",
+      "desc": "Da una reference suonata diversamente misura spettro medio e rapporto tra lati e centro e li applica all'audio asciutto con filtri lineari, esportabili anche come risposta all'impulso.",
+      "evidence": [
+        "perc-match",
+        "strings-match"
+      ],
+      "in": [
+        "audio"
+      ],
+      "out": [
+        "audio",
+        "file"
+      ],
+      "limits": "Solo colore e stereo: non ricava riverbero, saturazione, rumore o oscillazioni d'intonazione; dipende anche dalle note suonate; mai ascoltato."
     }
   ],
-  "basis": "93207608344192c3"
+  "basis": "5a7491301d41a727"
 }
