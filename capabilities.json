@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-17.2231",
-  "generated": "2026-12-17T22:31:46",
+  "version": "2026-12-17.2248",
+  "generated": "2026-12-17T22:48:32",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3962,7 +3962,24 @@
         "testo"
       ],
       "limits": "Audio nativo non dimostrato: il parlato viene riconosciuto solo come trascrizione e il modello migliore e' bloccato da limiti d'uso."
+    },
+    {
+      "id": "x_travaso_grammatica_piano",
+      "cluster": "MUSICA",
+      "name": "Loop di piano + altro loop -> stesso ritmo su nuova progressione",
+      "status": "probabile",
+      "desc": "Trascrive un loop di piano, ne ricava il ruolo di ogni nota nel suo accordo, e lo rilegge sugli accordi di un secondo loop (audio o MIDI) mantenendo tempo, durate e velocity; esce un MIDI e un WAV di piano.",
+      "evidence": "travaso (provato su loop sintetico, MIDI e WAV Pianoteq; mai ascoltato)",
+      "in": [
+        "audio",
+        "midi"
+      ],
+      "out": [
+        "midi",
+        "audio"
+      ],
+      "limits": "Pedale ignorato; accordi 9/11/13 letti come triadi o settime; nessun loop vero provato."
     }
   ],
-  "basis": "f43344c3904de7be"
+  "basis": "5a8c1ce3e52ef418"
 }
