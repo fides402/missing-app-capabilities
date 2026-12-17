@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-17.1324",
-  "generated": "2026-12-17T13:24:33",
+  "version": "2026-12-17.2231",
+  "generated": "2026-12-17T22:31:46",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3930,7 +3930,39 @@
         "testo"
       ],
       "limits": "Upload e allegato funzionano; l'ascolto nativo NON e' dimostrato: sul parlato il modello standard risponde di non riuscire ad ascoltare, e sul tono le risposte giuste vengono probabilmente da calcoli nella sua sandbox. Il modello Astra 6.3 non e' stato provato (tetto d'uso del piano esaurito). E' un testimone che puo' sbagliare con tono sicuro: il giudizio su come suona resta dell'utente. Usare chatgpt.com con i cookie puo' far limitare l'account."
+    },
+    {
+      "id": "x_ritmista_pattern_midi",
+      "cluster": "MUSICA",
+      "name": "Basso o armonia (MIDI o audio) -> pattern MIDI di batteria e percussioni per banchi Kontakt/NI",
+      "status": "probabile",
+      "desc": "App desktop che da una linea di basso o di accordi genera pattern MIDI per una batteria jazz GM e per percussioni di banchi West Africa, Cuba e India, scegliendo da un magazzino di circa 1500 pattern da manuali di batteria; la griglia cubana nasce dalla clave; trascinabile in un DAW.",
+      "evidence": "ritmista (magazzino pattern, 954 MIDI ufficiali India, grammatica da clave)",
+      "in": [
+        "midi",
+        "audio"
+      ],
+      "out": [
+        "midi",
+        "ui"
+      ],
+      "limits": "Mai ascoltato, mappa GM non confermata, Africa solo tasti pattern con colpi singoli ignoti da calibrare."
+    },
+    {
+      "id": "x_audio_nativo_chatgpt",
+      "cluster": "AI",
+      "name": "File audio -> ascolto da un modello ChatGPT con audio nativo",
+      "status": "ipotizzata",
+      "desc": "Skill che manda un WAV o MP3 a ChatGPT con la sessione dell'utente tramite un proxy locale, per avere un secondo orecchio su artefatti, strumenti e parlato.",
+      "evidence": "audio-nativo (upload e allegato funzionano)",
+      "in": [
+        "audio"
+      ],
+      "out": [
+        "testo"
+      ],
+      "limits": "Audio nativo non dimostrato: il parlato viene riconosciuto solo come trascrizione e il modello migliore e' bloccato da limiti d'uso."
     }
   ],
-  "basis": "5fd86e07416a13bb"
+  "basis": "f43344c3904de7be"
 }
