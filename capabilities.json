@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-16.2158",
-  "generated": "2026-12-16T21:58:14",
+  "version": "2026-12-17.1324",
+  "generated": "2026-12-17T13:24:33",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3915,7 +3915,22 @@
         "file"
       ],
       "limits": "Campione piccolo; effetto delle proposte non ancora misurato."
+    },
+    {
+      "id": "a_orecchio_esterno_chatgpt",
+      "cluster": "AUDIO",
+      "name": "Orecchio esterno: audio a un modello ChatGPT",
+      "status": "probabile",
+      "desc": "Un file audio (WAV/MP3) viene caricato sulla sessione ChatGPT dell'utente (API ricostruita: creazione file, upload sullo storage, conferma) e allegato a una conversazione; il modello risponde con una descrizione di cio' che sente (strumenti, ritmo, tonalita', artefatti, parlato). Serve a dare un secondo orecchio a un assistente che non ascolta.",
+      "evidence": "audio-nativo, opencode-gpt",
+      "in": [
+        "audio"
+      ],
+      "out": [
+        "testo"
+      ],
+      "limits": "Upload e allegato funzionano; l'ascolto nativo NON e' dimostrato: sul parlato il modello standard risponde di non riuscire ad ascoltare, e sul tono le risposte giuste vengono probabilmente da calcoli nella sua sandbox. Il modello Astra 6.3 non e' stato provato (tetto d'uso del piano esaurito). E' un testimone che puo' sbagliare con tono sicuro: il giudizio su come suona resta dell'utente. Usare chatgpt.com con i cookie puo' far limitare l'account."
     }
   ],
-  "basis": "2b52c5e434c40966"
+  "basis": "5fd86e07416a13bb"
 }
