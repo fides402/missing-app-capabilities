@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-17.2248",
-  "generated": "2026-12-17T22:48:32",
+  "version": "2026-12-18.2156",
+  "generated": "2026-12-18T21:56:58",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3979,7 +3979,23 @@
         "audio"
       ],
       "limits": "Pedale ignorato; accordi 9/11/13 letti come triadi o settime; nessun loop vero provato."
+    },
+    {
+      "id": "x_libro_feed_poster_scorrevole",
+      "cluster": "APP",
+      "name": "Libro (EPUB, PDF, MOBI, FB2, DOCX...) -> feed verticale di carte tipografiche che spiegano i capitoli",
+      "status": "ipotizzata",
+      "desc": "APK Android senza librerie: legge il libro in locale e lo spezza in passaggi senza tagli; ChatGPT (sessione via cookie) elenca i concetti e scrive in streaming una riga JSON per carta, che un motore HTML/CSS con 16 layout da poster disegna mentre si scorre; i concetti rimasti senza carta vengono richiesti di nuovo.",
+      "evidence": "scorri (formati provati su file di prova, feed provato nel browser con ChatGPT simulato, app avviata sul telefono)",
+      "in": [
+        "file"
+      ],
+      "out": [
+        "ui",
+        "testo"
+      ],
+      "limits": "Mai provata con ChatGPT vero; AZW3 e compressione HUFF dei MOBI mai provati; niente DRM ne' PDF scansionati; automatizzare chatgpt.com viola i suoi termini."
     }
   ],
-  "basis": "5a8c1ce3e52ef418"
+  "basis": "5e6d5216bbc3b464"
 }
