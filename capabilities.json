@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-22.1603",
-  "generated": "2026-12-22T16:03:25",
+  "version": "2026-12-22.1629",
+  "generated": "2026-12-22T16:29:37",
   "capabilities": [
     {
       "id": "a_mir",
@@ -3999,17 +3999,18 @@
     {
       "id": "x_stile_foto_da_piu_coppie",
       "cluster": "app",
-      "name": "stili fotografici adattivi ricavati da molte coppie prima/dopo",
+      "name": "Filtri fotografici approssimati da coppie prima/dopo",
       "status": "ipotizzata",
-      "desc": "da decine di coppie prima/dopo raggruppa quelle simili e ne ricava pochi stili trasferibili (curva tonale, resa del colore per tonalita', viraggio di ombre e luci, vignetta, grana); la tabella colori viene costruita sulla foto dell'utente con limiti su luce, neri, bianchi e pelle. Ogni stile e' provato su foto non usate per ricavarlo. App Android nativa; motore identico a quello di riferimento in Python. Resa non ancora giudicata dall'utente.",
+      "desc": "Da coppie prima/dopo ricava filtri parametrici (curva tonale, colore per tonalita', viraggio di ombre e luci, vignetta, grana, nitidezza locale) con limiti adattati alla foto, in un'app Android nativa. Provate tre varianti: l'utente giudica il risultato non somigliante ai filtri originali.",
       "evidence": "velatura",
       "in": [
         "file"
       ],
       "out": [
         "file"
-      ]
+      ],
+      "limits": "Da pochi esempi non si ricostruisce un preset: per la stessa resa servono i file del preset."
     }
   ],
-  "basis": "89374e95c79f3d2c"
+  "basis": "4f3049c77211a438"
 }
