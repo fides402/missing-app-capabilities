@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-27.0056",
-  "generated": "2026-12-27T00:56:22",
+  "version": "2026-12-27.2143",
+  "generated": "2026-12-27T21:43:18",
   "capabilities": [
     {
       "id": "a_mir",
@@ -4010,7 +4010,22 @@
         "file"
       ],
       "limits": "Da pochi esempi non si ricostruisce un preset: per la stessa resa servono i file del preset."
+    },
+    {
+      "id": "x_soluzioni_da_domande_e_risposte_pubbliche",
+      "cluster": "app",
+      "name": "Soluzioni a problemi pratici da domande e risposte pubbliche",
+      "status": "probabile",
+      "desc": "Dal problema raccontato a parole cerca in parallelo su siti di domande e risposte, forum di fondatori e archivi di studi (API ufficiali), poi un modello confronta le risposte e restituisce in chat strade con rischi, prossima mossa e fonti citate. Ricerche provate con dati veri; app Android mai provata con il modello.",
+      "evidence": "bandolo",
+      "in": [
+        "testo"
+      ],
+      "out": [
+        "testo",
+        "ui"
+      ]
     }
   ],
-  "basis": "8f027a3653e10376"
+  "basis": "825283763b4ad6af"
 }
