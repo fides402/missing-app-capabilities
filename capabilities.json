@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-27.2143",
-  "generated": "2026-12-27T21:43:18",
+  "version": "2026-12-27.2330",
+  "generated": "2026-12-27T23:30:20",
   "capabilities": [
     {
       "id": "a_mir",
@@ -4025,7 +4025,40 @@
         "testo",
         "ui"
       ]
+    },
+    {
+      "id": "x_previsione_gradimento_film",
+      "cluster": "app",
+      "name": "Previsione se un film o una serie piacerà",
+      "status": "probabile",
+      "desc": "Da voti propri e un titolo (o l'umore della serata e un periodo) un modello cerca trama e critica, prevede un voto con motivo e rischio, salva la previsione prima della visione e ne misura l'errore contro una base fissa. App Android compilata e provata solo con servizi simulati.",
+      "in": [
+        "testo",
+        "dati"
+      ],
+      "out": [
+        "testo",
+        "ui"
+      ],
+      "evidence": "fiuto",
+      "limits": "Mai provata sul telefono né con servizi veri; API del modello ricostruita."
+    },
+    {
+      "id": "x_vicini_di_gusto",
+      "cluster": "ai",
+      "name": "Raccomandazione da persone con voti simili, con verifica",
+      "status": "probabile",
+      "desc": "Da una trentina di voti propri trova in un archivio pubblico di voti le persone simili, stima i titoli non visti e verifica nascondendo un voto alla volta, confrontandosi con basi semplici.",
+      "in": [
+        "dati"
+      ],
+      "out": [
+        "dati",
+        "testo"
+      ],
+      "evidence": "fiuto",
+      "limits": "Script da PC; vantaggio piccolo sulle basi; archivio non commerciale e fermo al 2019."
     }
   ],
-  "basis": "825283763b4ad6af"
+  "basis": "d18d4e258c62ac7b"
 }
