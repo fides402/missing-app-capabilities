@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-28.1414",
-  "generated": "2026-12-28T14:14:25",
+  "version": "2026-12-28.1518",
+  "generated": "2026-12-28T15:18:12",
   "capabilities": [
     {
       "id": "a_mir",
@@ -4089,6 +4089,38 @@
       ],
       "evidence": "marea",
       "limits": "Verificata con test e misure su PC; suono mai giudicato a orecchio; accordi scritti a mano."
+    },
+    {
+      "id": "x_armonia_generata_da_corpus",
+      "cluster": "audio",
+      "name": "Progressioni sempre nuove imparate da brani di riferimento",
+      "status": "probabile",
+      "desc": "Impara quali accordi seguono quali da sequenze di brani veri e ne genera di nuove con le voci che si muovono poco.",
+      "in": [
+        "dati"
+      ],
+      "out": [
+        "midi",
+        "audio"
+      ],
+      "evidence": "marea",
+      "limits": "Trascrizioni automatiche e approssimative; verificata con test, non a orecchio."
+    },
+    {
+      "id": "x_parametri_appresi_dalla_risposta_fisica",
+      "cluster": "app",
+      "name": "App che impara per tentativi da come risponde il corpo",
+      "status": "ipotizzata",
+      "desc": "Cambia un parametro alla volta, misura l'effetto sul respiro e tiene cio' che calma, anche tra una sessione e l'altra.",
+      "in": [
+        "dati"
+      ],
+      "out": [
+        "dati",
+        "audio"
+      ],
+      "evidence": "marea",
+      "limits": "Provata solo in simulazione; su una persona vera il segnale e' rumoroso e servono molte sessioni."
     }
   ],
   "basis": "d845a8b3095085bb"
