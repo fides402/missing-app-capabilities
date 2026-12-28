@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-28.1518",
-  "generated": "2026-12-28T15:18:12",
+  "version": "2026-12-28.1615",
+  "generated": "2026-12-28T16:15:40",
   "capabilities": [
     {
       "id": "a_mir",
@@ -4121,7 +4121,22 @@
       ],
       "evidence": "marea",
       "limits": "Provata solo in simulazione; su una persona vera il segnale e' rumoroso e servono molte sessioni."
+    },
+    {
+      "id": "x_suono_che_rispecchia_e_guida_il_respiro",
+      "cluster": "audio",
+      "name": "Suono che rispecchia il respiro e poi lo guida piu' lento",
+      "status": "ipotizzata",
+      "desc": "La musica segue l'inspiro e l'espiro misurati dal telefono, poi prende il comando rallentando poco a poco, e torna a rispecchiare se perde la persona.",
+      "in": [
+        "dati"
+      ],
+      "out": [
+        "audio"
+      ],
+      "evidence": "marea",
+      "limits": "Provata con respiro simulato; su una persona l'effetto di guida non e' ancora verificato."
     }
   ],
-  "basis": "d845a8b3095085bb"
+  "basis": "290cf040013aef25"
 }
