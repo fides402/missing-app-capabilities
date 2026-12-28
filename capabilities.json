@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-27.2330",
-  "generated": "2026-12-27T23:30:20",
+  "version": "2026-12-28.1414",
+  "generated": "2026-12-28T14:14:25",
   "capabilities": [
     {
       "id": "a_mir",
@@ -4058,7 +4058,38 @@
       ],
       "evidence": "fiuto",
       "limits": "Script da PC; vantaggio piccolo sulle basi; archivio non commerciale e fermo al 2019."
+    },
+    {
+      "id": "x_respiro_da_sensore_telefono",
+      "cluster": "app",
+      "name": "Lettura del respiro col telefono sul corpo",
+      "status": "ipotizzata",
+      "desc": "Dall'accelerometro di un telefono appoggiato su petto o pancia ricava onda del respiro, frequenza e regolarita', riconosce i movimenti e guida un respiro piu' lento.",
+      "in": [
+        "dati"
+      ],
+      "out": [
+        "dati",
+        "ui"
+      ],
+      "evidence": "marea",
+      "limits": "Provata solo su dati simulati; dai ritmi del respiro non si leggono le emozioni."
+    },
+    {
+      "id": "x_musica_generativa_adattiva",
+      "cluster": "audio",
+      "name": "Musica generata dal vivo che segue un segnale",
+      "status": "probabile",
+      "desc": "Synth proprio in Kotlin (accordi che scivolano, strumenti morbidi, riverbero) con progressioni che cambiano secondo lo stato misurato, per un flusso continuo.",
+      "in": [
+        "dati"
+      ],
+      "out": [
+        "audio"
+      ],
+      "evidence": "marea",
+      "limits": "Verificata con test e misure su PC; suono mai giudicato a orecchio; accordi scritti a mano."
     }
   ],
-  "basis": "d18d4e258c62ac7b"
+  "basis": "d845a8b3095085bb"
 }
