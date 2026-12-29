@@ -1,6 +1,6 @@
 {
   "version": "2026-12-29.2347",
-  "generated": "2026-12-29T23:47:48",
+  "generated": "2026-12-29T23:47:57",
   "capabilities": [
     {
       "id": "a_mir",
@@ -4136,6 +4136,24 @@
       ],
       "evidence": "marea",
       "limits": "Provata con respiro simulato; su una persona l'effetto di guida non e' ancora verificato."
+    },
+    {
+      "id": "x_playlist_da_descrizione_foto_riferimento",
+      "cluster": "AUDIO",
+      "name": "Playlist di dischi poco noti da parole, foto o brano di riferimento",
+      "status": "probabile",
+      "desc": "Una descrizione, una foto o un riferimento diventano filtri sul catalogo dei dischi e valori audio; i brani trovati si ascoltano in coda da un servizio video.",
+      "in": [
+        "testo",
+        "file",
+        "pagina_web"
+      ],
+      "out": [
+        "audio",
+        "dati"
+      ],
+      "evidence": "crate30",
+      "limits": "Interpretazione del testo non ancora tarata; ascolto del riferimento mai provato con un modello vero."
     }
   ],
   "basis": "4be3a6a80840de0c"
