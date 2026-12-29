@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-28.1615",
-  "generated": "2026-12-28T16:15:40",
+  "version": "2026-12-29.2347",
+  "generated": "2026-12-29T23:47:48",
   "capabilities": [
     {
       "id": "a_mir",
@@ -4031,7 +4031,7 @@
       "cluster": "app",
       "name": "Previsione se un film o una serie piacerà",
       "status": "probabile",
-      "desc": "Da voti propri e un titolo (o l'umore della serata e un periodo) un modello cerca trama e critica, prevede un voto con motivo e rischio, salva la previsione prima della visione e ne misura l'errore contro una base fissa. App Android compilata e provata solo con servizi simulati.",
+      "desc": "Da voti propri e un titolo (o l'umore della serata e un periodo) raccoglie uscite, schede e trame da archivi pubblici; un modello via API gratuita sceglie i candidati e prevede un voto con motivo e rischio, con richieste compattate sotto il limite al minuto e passaggio al modello successivo quando è pieno. Salva la previsione prima della visione e ne misura l'errore contro una base fissa. Catena provata da PC con servizi veri.",
       "in": [
         "testo",
         "dati"
@@ -4041,7 +4041,7 @@
         "ui"
       ],
       "evidence": "fiuto",
-      "limits": "Mai provata sul telefono né con servizi veri; API del modello ricostruita."
+      "limits": "Sul telefono solo installata, mai aperta. Senza ricerca web: sulle uscite recenti le fonti sono poche e il giudizio è meno sicuro. Qualità delle previsioni non ancora misurata."
     },
     {
       "id": "x_vicini_di_gusto",
@@ -4138,5 +4138,5 @@
       "limits": "Provata con respiro simulato; su una persona l'effetto di guida non e' ancora verificato."
     }
   ],
-  "basis": "290cf040013aef25"
+  "basis": "4be3a6a80840de0c"
 }
