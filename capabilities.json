@@ -1,6 +1,6 @@
 {
-  "version": "2027-01-01.0311",
-  "generated": "2027-01-01T03:11:47",
+  "version": "2027-01-01.2341",
+  "generated": "2027-01-01T23:41:35",
   "capabilities": [
     {
       "id": "a_mir",
@@ -4170,7 +4170,24 @@
         "audio"
       ],
       "limits": "La sala e' un'ipotesi plausibile, non un rilievo; da musica senza pause i decadimenti sono solo limiti superiori. Non ancora ascoltato ne' provato in una DAW."
+    },
+    {
+      "id": "x_ricrea_giro_chitarra_rack_ableton",
+      "cluster": "MUSICA",
+      "name": "Ricreare un giro di chitarra da una registrazione in un progetto Ableton",
+      "status": "probabile",
+      "desc": "Da pochi secondi di chitarra sola ricava note, corde, tempi e dinamiche (due trascrizioni indipendenti), li allinea nota per nota al render di una chitarra virtuale, regola colore ed equalizzazione sull'originale e genera un progetto Ableton con il rack gia' pronto.",
+      "evidence": "sylvia-chitarra",
+      "in": [
+        "audio"
+      ],
+      "out": [
+        "midi",
+        "audio",
+        "file"
+      ],
+      "limits": "Provato su un solo giro di 6 secondi; progetto non ancora aperto in Live e resa non ancora giudicata a orecchio."
     }
   ],
-  "basis": "467478a2e4295e3c"
+  "basis": "d35df0915272ee19"
 }
