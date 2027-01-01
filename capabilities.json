@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-30.0039",
-  "generated": "2026-12-30T00:39:55",
+  "version": "2027-01-01.0311",
+  "generated": "2027-01-01T03:11:47",
   "capabilities": [
     {
       "id": "a_mir",
@@ -4154,7 +4154,23 @@
       ],
       "evidence": "crate30",
       "limits": "Interpretazione del testo non ancora tarata; ascolto del riferimento mai provato con un modello vero."
+    },
+    {
+      "id": "x_sala_da_registrazione_vst3",
+      "cluster": "AUDIO",
+      "name": "Sala virtuale ricostruita da una registrazione, come plugin VST3",
+      "status": "probabile",
+      "desc": "Dagli stem di una registrazione (livelli, coerenza fra i canali, rilasci) ricava un'ipotesi di sala e di ripresa, genera la risposta all'impulso con decadimenti per ottava e la mette in un VST3/Standalone con fonti spostabili su un palco disegnato.",
+      "evidence": "ramsey-stage, ortostage (test DSP e pluginval superati)",
+      "in": [
+        "audio"
+      ],
+      "out": [
+        "ui",
+        "audio"
+      ],
+      "limits": "La sala e' un'ipotesi plausibile, non un rilievo; da musica senza pause i decadimenti sono solo limiti superiori. Non ancora ascoltato ne' provato in una DAW."
     }
   ],
-  "basis": "4be3a6a80840de0c"
+  "basis": "467478a2e4295e3c"
 }
